@@ -1,0 +1,4592 @@
+{
+  "meta": {
+    "title": "Labas!",
+    "version": 1,
+    "status": "NEEDS NATIVE CHECK – translations, stress marks and notes were drafted and should be reviewed by a native speaker.",
+    "fields": {
+      "id": "unique id, also the audio file name (audio/<id>.mp3)",
+      "lithuanian": "the phrase",
+      "english": "translation",
+      "stressed": "pronunciation hint with stress marks",
+      "note": "optional tip shown after answering",
+      "alt": "optional other accepted English answers"
+    }
+  },
+  "levels": [
+    {
+      "id": 1,
+      "title": "First words",
+      "situation": "Your very first Lithuanian words: hello, bye, yes, no, please, thank you and counting to ten.",
+      "icon": "👋",
+      "color": "#FDB913",
+      "badge": {
+        "name": "First Words",
+        "emoji": "👋"
+      },
+      "grammar": {
+        "title": "Sounds & letters",
+        "sections": [
+          {
+            "h": "Good news: it's spelled how it sounds",
+            "p": "Lithuanian is very phonetic. Once you know a few special letters you can read almost anything out loud."
+          },
+          {
+            "h": "The special letters",
+            "p": "š = 'sh' (as in shoe) · ž = 's' in measure · č = 'ch' (as in chat) · ė = a long 'eh' · y and į = a long 'ee' · ū and ų = a long 'oo' · ą and ę = long 'ah' and 'eh'. The little tail (ą ę į ų) just means 'make it long' – it is not nasal any more.",
+            "examples": [
+              [
+                "Ačiū",
+                "thank you – 'AH-choo'"
+              ],
+              [
+                "šeši",
+                "six – 'sheh-SHI'"
+              ]
+            ]
+          },
+          {
+            "h": "No 'a' or 'the'",
+            "p": "Lithuanian has no articles at all. 'Kava' means 'coffee', 'a coffee' and 'the coffee'. One less thing to learn!"
+          },
+          {
+            "h": "Friendly vs polite",
+            "p": "'Labas' is a casual 'hi' for friends. 'Sveiki' is a polite hello – perfect for older people or more than one person.",
+            "examples": [
+              [
+                "Labas!",
+                "Hi! (to a friend)"
+              ],
+              [
+                "Sveiki!",
+                "Hello! (polite / to a group)"
+              ]
+            ]
+          },
+          {
+            "h": "Stress marks",
+            "p": "In the hint line you'll see marks like lãbas or ačiū. They show which part of the word to stress. They are never written in normal text – they're just a pronunciation helper."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "L1-1",
+          "title": "Hello!",
+          "items": [
+            {
+              "id": "l1-labas",
+              "lithuanian": "Labas!",
+              "english": "Hi!",
+              "stressed": "Lãbas!",
+              "note": "The everyday 'hi' between friends.",
+              "alt": [
+                "Hello!",
+                "Hi"
+              ]
+            },
+            {
+              "id": "l1-sveiki",
+              "lithuanian": "Sveiki!",
+              "english": "Hello!",
+              "stressed": "Sveikì!",
+              "note": "A polite hello – use it with his parents.",
+              "alt": [
+                "Hi!"
+              ]
+            },
+            {
+              "id": "l1-labas-rytas",
+              "lithuanian": "Labas rytas!",
+              "english": "Good morning!",
+              "stressed": "Lãbas rýtas!"
+            },
+            {
+              "id": "l1-laba-diena",
+              "lithuanian": "Laba diena!",
+              "english": "Good afternoon!",
+              "stressed": "Labà dienà!",
+              "note": "Literally 'good day' – used from late morning until evening.",
+              "alt": [
+                "Good day!"
+              ]
+            },
+            {
+              "id": "l1-labas-vakaras",
+              "lithuanian": "Labas vakaras!",
+              "english": "Good evening!",
+              "stressed": "Lãbas vãkaras!"
+            },
+            {
+              "id": "l1-labanakt",
+              "lithuanian": "Labanakt!",
+              "english": "Good night!",
+              "stressed": "Labanãkt!",
+              "note": "A shortened 'laba naktis' – said when going to bed."
+            }
+          ]
+        },
+        {
+          "id": "L1-2",
+          "title": "Goodbye",
+          "items": [
+            {
+              "id": "l1-viso-gero",
+              "lithuanian": "Viso gero!",
+              "english": "Goodbye!",
+              "stressed": "Vìso gẽro!",
+              "note": "Literally 'all the best!'",
+              "alt": [
+                "Bye!"
+              ]
+            },
+            {
+              "id": "l1-iki",
+              "lithuanian": "Iki!",
+              "english": "Bye!",
+              "stressed": "Ikì!",
+              "note": "Short and casual, like 'see ya!'",
+              "alt": [
+                "See you!"
+              ]
+            },
+            {
+              "id": "l1-iki-pasimatymo",
+              "lithuanian": "Iki pasimatymo!",
+              "english": "See you later!",
+              "stressed": "Ikì pasimãtymo!",
+              "note": "Literally 'until we see each other'.",
+              "alt": [
+                "See you!"
+              ]
+            },
+            {
+              "id": "l1-iki-rytojaus",
+              "lithuanian": "Iki rytojaus!",
+              "english": "See you tomorrow!",
+              "stressed": "Ikì rytójaus!"
+            },
+            {
+              "id": "l1-kaip-sekasi",
+              "lithuanian": "Kaip sekasi?",
+              "english": "How are you?",
+              "stressed": "Kaĩp sẽkasi?",
+              "note": "Literally 'how is it going?'",
+              "alt": [
+                "How's it going?"
+              ]
+            },
+            {
+              "id": "l1-gerai-aciu",
+              "lithuanian": "Gerai, ačiū!",
+              "english": "Fine, thank you!",
+              "stressed": "Geraĩ, ãčiū!",
+              "alt": [
+                "Good, thanks!",
+                "Fine, thanks!"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L1-3",
+          "title": "Yes, no, please, thanks",
+          "items": [
+            {
+              "id": "l1-taip",
+              "lithuanian": "Taip",
+              "english": "Yes",
+              "stressed": "Taĩp"
+            },
+            {
+              "id": "l1-ne",
+              "lithuanian": "Ne",
+              "english": "No",
+              "stressed": "Nè"
+            },
+            {
+              "id": "l1-prasau",
+              "lithuanian": "Prašau",
+              "english": "Please",
+              "stressed": "Prašaũ",
+              "note": "'Prašau' literally means 'I ask'."
+            },
+            {
+              "id": "l1-aciu",
+              "lithuanian": "Ačiū",
+              "english": "Thank you",
+              "stressed": "Ãčiū",
+              "note": "Sounds a bit like a sneeze: 'AH-choo'!",
+              "alt": [
+                "Thanks"
+              ]
+            },
+            {
+              "id": "l1-labai-aciu",
+              "lithuanian": "Labai ačiū!",
+              "english": "Thank you very much!",
+              "stressed": "Labaĩ ãčiū!",
+              "alt": [
+                "Thanks a lot!"
+              ]
+            },
+            {
+              "id": "l1-prasom",
+              "lithuanian": "Prašom",
+              "english": "You're welcome",
+              "stressed": "Prãšom",
+              "note": "Also means 'here you go' when handing something over.",
+              "alt": [
+                "Here you go"
+              ]
+            },
+            {
+              "id": "l1-atsiprasau",
+              "lithuanian": "Atsiprašau",
+              "english": "Sorry",
+              "stressed": "Atsiprašaũ",
+              "note": "Means both 'sorry' and 'excuse me'.",
+              "alt": [
+                "Excuse me"
+              ]
+            },
+            {
+              "id": "l1-nieko-tokio",
+              "lithuanian": "Nieko tokio",
+              "english": "No problem",
+              "stressed": "Niẽko tokio",
+              "note": "Literally 'nothing like that' – the reply to 'sorry'.",
+              "alt": [
+                "It's nothing",
+                "That's okay"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L1-4",
+          "title": "Numbers 0–5",
+          "items": [
+            {
+              "id": "l1-nulis",
+              "lithuanian": "nulis",
+              "english": "zero",
+              "stressed": "nùlis"
+            },
+            {
+              "id": "l1-vienas",
+              "lithuanian": "vienas",
+              "english": "one",
+              "stressed": "víenas"
+            },
+            {
+              "id": "l1-du",
+              "lithuanian": "du",
+              "english": "two",
+              "stressed": "dù"
+            },
+            {
+              "id": "l1-trys",
+              "lithuanian": "trys",
+              "english": "three",
+              "stressed": "trỹs"
+            },
+            {
+              "id": "l1-keturi",
+              "lithuanian": "keturi",
+              "english": "four",
+              "stressed": "keturì"
+            },
+            {
+              "id": "l1-penki",
+              "lithuanian": "penki",
+              "english": "five",
+              "stressed": "penkì"
+            }
+          ]
+        },
+        {
+          "id": "L1-5",
+          "title": "Numbers 6–10",
+          "items": [
+            {
+              "id": "l1-sesi",
+              "lithuanian": "šeši",
+              "english": "six",
+              "stressed": "šešì",
+              "note": "'š' sounds like 'sh': sheh-SHI."
+            },
+            {
+              "id": "l1-septyni",
+              "lithuanian": "septyni",
+              "english": "seven",
+              "stressed": "septynì"
+            },
+            {
+              "id": "l1-astuoni",
+              "lithuanian": "aštuoni",
+              "english": "eight",
+              "stressed": "aštuonì"
+            },
+            {
+              "id": "l1-devyni",
+              "lithuanian": "devyni",
+              "english": "nine",
+              "stressed": "devynì"
+            },
+            {
+              "id": "l1-desimt",
+              "lithuanian": "dešimt",
+              "english": "ten",
+              "stressed": "dẽšimt"
+            },
+            {
+              "id": "l1-du-prasau",
+              "lithuanian": "Du, prašau.",
+              "english": "Two, please.",
+              "stressed": "Dù, prašaũ."
+            }
+          ]
+        }
+      ],
+      "mission": {
+        "id": "M1",
+        "title": "Meeting the neighbour",
+        "intro": "His friendly neighbour Rūta knocks on the door. Say hello and be polite!",
+        "partner": {
+          "name": "Rūta",
+          "avatar": "👩"
+        },
+        "turns": [
+          {
+            "them": {
+              "id": "m1-1a-labas",
+              "lithuanian": "Labas!",
+              "english": "Hi!",
+              "stressed": "Lãbas!"
+            },
+            "reply": {
+              "id": "m1-1b-labas",
+              "lithuanian": "Labas!",
+              "english": "Hi!",
+              "stressed": "Lãbas!"
+            },
+            "type": "choose",
+            "options": [
+              "Viso gero!",
+              "Ačiū!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m1-2a-kaip-sekasi",
+              "lithuanian": "Kaip sekasi?",
+              "english": "How are you?",
+              "stressed": "Kaĩp sẽkasi?"
+            },
+            "reply": {
+              "id": "m1-2b-gerai-aciu",
+              "lithuanian": "Gerai, ačiū!",
+              "english": "Fine, thank you!",
+              "stressed": "Geraĩ, ãčiū!"
+            },
+            "type": "choose",
+            "options": [
+              "Taip, prašau.",
+              "Iki!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m1-3a-ar-nori-kavos",
+              "lithuanian": "Ar nori kavos?",
+              "english": "Would you like some coffee?",
+              "stressed": "Ar̃ nóri kavõs?"
+            },
+            "reply": {
+              "id": "m1-3b-taip-prasau",
+              "lithuanian": "Taip, prašau!",
+              "english": "Yes, please!",
+              "stressed": "Taĩp, prašaũ!"
+            },
+            "type": "choose",
+            "options": [
+              "Labanakt!",
+              "Penki."
+            ]
+          },
+          {
+            "them": {
+              "id": "m1-4a-vienas-ar-du",
+              "lithuanian": "Vienas ar du?",
+              "english": "One or two?",
+              "stressed": "Víenas ar̃ dù?"
+            },
+            "reply": {
+              "id": "m1-4b-du-prasau",
+              "lithuanian": "Du, prašau.",
+              "english": "Two, please.",
+              "stressed": "Dù, prašaũ."
+            },
+            "type": "build",
+            "options": [
+              "trys",
+              "ne"
+            ],
+            "hint": "Two, please."
+          },
+          {
+            "them": {
+              "id": "m1-5a-prasom",
+              "lithuanian": "Prašom!",
+              "english": "Here you go!",
+              "stressed": "Prãšom!"
+            },
+            "reply": {
+              "id": "m1-5b-labai-aciu",
+              "lithuanian": "Labai ačiū!",
+              "english": "Thank you very much!",
+              "stressed": "Labaĩ ãčiū!"
+            },
+            "type": "choose",
+            "options": [
+              "Labas rytas!",
+              "Ne."
+            ]
+          },
+          {
+            "them": {
+              "id": "m1-6a-oi-atsiprasau",
+              "lithuanian": "Oi, atsiprašau!",
+              "english": "Oops, sorry!",
+              "stressed": "Õi, atsiprašaũ!"
+            },
+            "reply": {
+              "id": "m1-6b-nieko-tokio",
+              "lithuanian": "Nieko tokio!",
+              "english": "No problem!",
+              "stressed": "Niẽko tokio!"
+            },
+            "type": "choose",
+            "options": [
+              "Labas vakaras!",
+              "Septyni."
+            ]
+          },
+          {
+            "them": {
+              "id": "m1-7a-iki-rytojaus",
+              "lithuanian": "Iki rytojaus!",
+              "english": "See you tomorrow!",
+              "stressed": "Ikì rytójaus!"
+            },
+            "reply": {
+              "id": "m1-7b-viso-gero",
+              "lithuanian": "Viso gero!",
+              "english": "Goodbye!",
+              "stressed": "Vìso gẽro!"
+            },
+            "type": "choose",
+            "options": [
+              "Labas!",
+              "Taip."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Café",
+      "situation": "Order a coffee and a slice of cake, ask the price and pay.",
+      "icon": "☕",
+      "color": "#006A44",
+      "badge": {
+        "name": "Café Regular",
+        "emoji": "☕"
+      },
+      "grammar": {
+        "title": "Words change their endings",
+        "sections": [
+          {
+            "h": "Endings do the work",
+            "p": "In English, word order shows who does what. In Lithuanian the END of a word changes instead. These forms are called 'cases'. Don't panic – you'll learn them as ready-made phrases."
+          },
+          {
+            "h": "Ordering something: -ą / -ę",
+            "p": "When you order or want something, the ending usually changes: kava → kavą, arbata → arbatą. This is the 'object' form.",
+            "examples": [
+              [
+                "kava → Vieną kavą, prašau.",
+                "coffee → One coffee, please."
+              ]
+            ]
+          },
+          {
+            "h": "'Some' / 'of': -os / -o",
+            "p": "When you mean 'some' or 'a piece of', the word takes the 'of' ending: arbata → arbatos, pyragas → pyrago.",
+            "examples": [
+              [
+                "Prašyčiau arbatos.",
+                "I'd like some tea."
+              ],
+              [
+                "gabalėlį pyrago",
+                "a piece of cake"
+              ]
+            ]
+          },
+          {
+            "h": "Euros and numbers",
+            "p": "1 euras · 2–9 eurai · 10–20 and round tens eurų. Prices are easy to recognise even if the ending changes!",
+            "examples": [
+              [
+                "vienas euras",
+                "one euro"
+              ],
+              [
+                "trys eurai",
+                "three euros"
+              ],
+              [
+                "dešimt eurų",
+                "ten euros"
+              ]
+            ]
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "L2-1",
+          "title": "In the café",
+          "items": [
+            {
+              "id": "l2-kava",
+              "lithuanian": "kava",
+              "english": "coffee",
+              "stressed": "kavà"
+            },
+            {
+              "id": "l2-arbata",
+              "lithuanian": "arbata",
+              "english": "tea",
+              "stressed": "arbatà"
+            },
+            {
+              "id": "l2-pyragas",
+              "lithuanian": "pyragas",
+              "english": "cake",
+              "stressed": "pyrãgas",
+              "note": "Pyragas can be any cake or pie."
+            },
+            {
+              "id": "l2-vanduo",
+              "lithuanian": "vanduo",
+              "english": "water",
+              "stressed": "vanduõ"
+            },
+            {
+              "id": "l2-sultys",
+              "lithuanian": "sultys",
+              "english": "juice",
+              "stressed": "sùltys",
+              "note": "Always plural – like 'trousers' in English."
+            },
+            {
+              "id": "l2-kavine",
+              "lithuanian": "kavinė",
+              "english": "café",
+              "stressed": "kavìnė"
+            }
+          ]
+        },
+        {
+          "id": "L2-2",
+          "title": "Ordering",
+          "items": [
+            {
+              "id": "l2-viena-kava-prasau",
+              "lithuanian": "Vieną kavą, prašau.",
+              "english": "One coffee, please.",
+              "stressed": "Víeną kãvą, prašaũ.",
+              "note": "Kava becomes kavą when you order it.",
+              "alt": [
+                "A coffee, please."
+              ]
+            },
+            {
+              "id": "l2-prasyciau-arbatos",
+              "lithuanian": "Prašyčiau arbatos.",
+              "english": "I'd like some tea.",
+              "stressed": "Prašýčiau arbatõs.",
+              "note": "A very polite way to order.",
+              "alt": [
+                "I would like some tea."
+              ]
+            },
+            {
+              "id": "l2-su-pienu",
+              "lithuanian": "Su pienu",
+              "english": "With milk",
+              "stressed": "Sù píenu"
+            },
+            {
+              "id": "l2-be-cukraus",
+              "lithuanian": "Be cukraus",
+              "english": "Without sugar",
+              "stressed": "Bè cùkraus"
+            },
+            {
+              "id": "l2-ir-gabaleli-pyrago",
+              "lithuanian": "Ir gabalėlį pyrago",
+              "english": "And a piece of cake",
+              "stressed": "Ir̃ gabalė̃lį pyrãgo",
+              "alt": [
+                "And a slice of cake"
+              ]
+            },
+            {
+              "id": "l2-tai-viskas",
+              "lithuanian": "Tai viskas.",
+              "english": "That's all.",
+              "stressed": "Taĩ vìskas.",
+              "alt": [
+                "That is all."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L2-3",
+          "title": "Numbers 11–25",
+          "items": [
+            {
+              "id": "l2-vienuolika",
+              "lithuanian": "vienuolika",
+              "english": "eleven",
+              "stressed": "víenuolika",
+              "note": "The teens all end in -lika."
+            },
+            {
+              "id": "l2-dvylika",
+              "lithuanian": "dvylika",
+              "english": "twelve",
+              "stressed": "dvýlika"
+            },
+            {
+              "id": "l2-penkiolika",
+              "lithuanian": "penkiolika",
+              "english": "fifteen",
+              "stressed": "penkiólika"
+            },
+            {
+              "id": "l2-dvidesimt",
+              "lithuanian": "dvidešimt",
+              "english": "twenty",
+              "stressed": "dvìdešimt",
+              "note": "Literally 'two-ten'."
+            },
+            {
+              "id": "l2-dvidesimt-penki",
+              "lithuanian": "dvidešimt penki",
+              "english": "twenty-five",
+              "stressed": "dvìdešimt penkì"
+            }
+          ]
+        },
+        {
+          "id": "L2-4",
+          "title": "Tens up to 100",
+          "items": [
+            {
+              "id": "l2-trisdesimt",
+              "lithuanian": "trisdešimt",
+              "english": "thirty",
+              "stressed": "trìsdešimt"
+            },
+            {
+              "id": "l2-keturiasdesimt",
+              "lithuanian": "keturiasdešimt",
+              "english": "forty",
+              "stressed": "kẽturiasdešimt"
+            },
+            {
+              "id": "l2-penkiasdesimt",
+              "lithuanian": "penkiasdešimt",
+              "english": "fifty",
+              "stressed": "peñkiasdešimt"
+            },
+            {
+              "id": "l2-simtas",
+              "lithuanian": "šimtas",
+              "english": "one hundred",
+              "stressed": "šim̃tas",
+              "alt": [
+                "hundred",
+                "a hundred"
+              ]
+            },
+            {
+              "id": "l2-euras",
+              "lithuanian": "euras",
+              "english": "euro",
+              "stressed": "eũras"
+            },
+            {
+              "id": "l2-trys-eurai",
+              "lithuanian": "trys eurai",
+              "english": "three euros",
+              "stressed": "trỹs eũrai",
+              "note": "2–9 euros: eurai."
+            }
+          ]
+        },
+        {
+          "id": "L2-5",
+          "title": "Paying",
+          "items": [
+            {
+              "id": "l2-kiek-kainuoja",
+              "lithuanian": "Kiek kainuoja?",
+              "english": "How much is it?",
+              "stressed": "Kíek kainúoja?",
+              "note": "The most useful question in any shop!",
+              "alt": [
+                "How much does it cost?"
+              ]
+            },
+            {
+              "id": "l2-ar-galiu-moketi-kortele",
+              "lithuanian": "Ar galiu mokėti kortele?",
+              "english": "Can I pay by card?",
+              "stressed": "Ar̃ galiù mokė́ti kortelè?",
+              "note": "'Ar' at the start turns a sentence into a yes/no question."
+            },
+            {
+              "id": "l2-grynais",
+              "lithuanian": "Grynais",
+              "english": "In cash",
+              "stressed": "Grynaĩs",
+              "alt": [
+                "Cash"
+              ]
+            },
+            {
+              "id": "l2-prasom-jusu-kava",
+              "lithuanian": "Prašom, jūsų kava.",
+              "english": "Here's your coffee.",
+              "stressed": "Prãšom, jū́sų kavà.",
+              "alt": [
+                "Here you go, your coffee."
+              ]
+            },
+            {
+              "id": "l2-grazos-nereikia",
+              "lithuanian": "Grąžos nereikia.",
+              "english": "Keep the change.",
+              "stressed": "Grąžõs nereĩkia.",
+              "note": "Literally 'no change needed'."
+            },
+            {
+              "id": "l2-zinoma",
+              "lithuanian": "Žinoma!",
+              "english": "Of course!",
+              "stressed": "Žìnoma!",
+              "alt": [
+                "Sure!"
+              ]
+            }
+          ]
+        }
+      ],
+      "mission": {
+        "id": "M2",
+        "title": "Coffee & cake",
+        "intro": "You're in a cosy café in Vilnius old town. Order a coffee with milk and a piece of cake, then pay.",
+        "partner": {
+          "name": "Barista",
+          "avatar": "🧑‍🍳"
+        },
+        "turns": [
+          {
+            "them": {
+              "id": "m2-1a-laba-diena-ko-noretumete",
+              "lithuanian": "Laba diena! Ko norėtumėte?",
+              "english": "Good afternoon! What would you like?",
+              "stressed": "Labà dienà! Kõ norė́tumėte?"
+            },
+            "reply": {
+              "id": "m2-1b-viena-kava-prasau",
+              "lithuanian": "Vieną kavą, prašau.",
+              "english": "One coffee, please.",
+              "stressed": "Víeną kãvą, prašaũ."
+            },
+            "type": "build",
+            "options": [
+              "arbatos",
+              "du"
+            ],
+            "hint": "One coffee, please."
+          },
+          {
+            "them": {
+              "id": "m2-2a-su-pienu",
+              "lithuanian": "Su pienu?",
+              "english": "With milk?",
+              "stressed": "Sù píenu?"
+            },
+            "reply": {
+              "id": "m2-2b-taip-su-pienu",
+              "lithuanian": "Taip, su pienu.",
+              "english": "Yes, with milk.",
+              "stressed": "Taĩp, sù píenu."
+            },
+            "type": "choose",
+            "options": [
+              "Dvidešimt.",
+              "Labanakt!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m2-3a-ar-dar-ko-nors",
+              "lithuanian": "Ar dar ko nors?",
+              "english": "Anything else?",
+              "stressed": "Ar̃ dár kõ nórs?"
+            },
+            "reply": {
+              "id": "m2-3b-ir-gabaleli-pyrago",
+              "lithuanian": "Ir gabalėlį pyrago.",
+              "english": "And a piece of cake.",
+              "stressed": "Ir̃ gabalė̃lį pyrãgo."
+            },
+            "type": "choose",
+            "options": [
+              "Viso gero!",
+              "Šeši."
+            ]
+          },
+          {
+            "them": {
+              "id": "m2-4a-gerai-ar-tai-viskas",
+              "lithuanian": "Gerai. Ar tai viskas?",
+              "english": "Okay. Is that all?",
+              "stressed": "Geraĩ. Ar̃ taĩ vìskas?"
+            },
+            "reply": {
+              "id": "m2-4b-taip-tai-viskas",
+              "lithuanian": "Taip, tai viskas.",
+              "english": "Yes, that's all.",
+              "stressed": "Taĩp, taĩ vìskas."
+            },
+            "type": "choose",
+            "options": [
+              "Ne, grynais.",
+              "Labas rytas!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m2-5a-prasom-jusu-kava-ir-pyragas",
+              "lithuanian": "Prašom, jūsų kava ir pyragas.",
+              "english": "Here's your coffee and cake.",
+              "stressed": "Prãšom, jū́sų kavà ir̃ pyrãgas."
+            },
+            "reply": {
+              "id": "m2-5b-aciu-kiek-kainuoja",
+              "lithuanian": "Ačiū! Kiek kainuoja?",
+              "english": "Thanks! How much is it?",
+              "stressed": "Ãčiū! Kíek kainúoja?"
+            },
+            "type": "choose",
+            "options": [
+              "Su pienu.",
+              "Iki rytojaus!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m2-6a-penki-eurai",
+              "lithuanian": "Penki eurai.",
+              "english": "Five euros.",
+              "stressed": "Penkì eũrai."
+            },
+            "reply": {
+              "id": "m2-6b-ar-galiu-moketi-kortele",
+              "lithuanian": "Ar galiu mokėti kortele?",
+              "english": "Can I pay by card?",
+              "stressed": "Ar̃ galiù mokė́ti kortelè?"
+            },
+            "type": "choose",
+            "options": [
+              "Be cukraus.",
+              "Vienuolika."
+            ]
+          },
+          {
+            "them": {
+              "id": "m2-7a-zinoma",
+              "lithuanian": "Žinoma!",
+              "english": "Of course!",
+              "stressed": "Žìnoma!"
+            },
+            "reply": {
+              "id": "m2-7b-labai-aciu-viso-gero",
+              "lithuanian": "Labai ačiū! Viso gero!",
+              "english": "Thank you very much! Goodbye!",
+              "stressed": "Labaĩ ãčiū! Vìso gẽro!"
+            },
+            "type": "choose",
+            "options": [
+              "Labas!",
+              "Ne, ačiū."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "title": "Introduce yourself",
+      "situation": "Tell people your name, where you're from, what you do – and that it's nice to meet them.",
+      "icon": "🙋",
+      "color": "#C1272D",
+      "badge": {
+        "name": "Social Butterfly",
+        "emoji": "🦋"
+      },
+      "grammar": {
+        "title": "'I am' and he/she endings",
+        "sections": [
+          {
+            "h": "You can drop 'I'",
+            "p": "The verb ending already shows who is speaking, so 'aš' (I) is optional. 'Esu iš Anglijos' and 'Aš esu iš Anglijos' both mean 'I'm from England'."
+          },
+          {
+            "h": "To be: būti",
+            "p": "aš esu (I am) · tu esi (you are) · jis / ji yra (he / she is).",
+            "examples": [
+              [
+                "Aš esu studentė.",
+                "I'm a student."
+              ],
+              [
+                "Jis yra lietuvis.",
+                "He is Lithuanian."
+              ]
+            ]
+          },
+          {
+            "h": "Words for women end in -a or -ė",
+            "p": "Jobs and nationalities have a 'he' and a 'she' version. As a woman you'll use the -a / -ė forms.",
+            "examples": [
+              [
+                "mokytojas → mokytoja",
+                "teacher (m → f)"
+              ],
+              [
+                "studentas → studentė",
+                "student (m → f)"
+              ],
+              [
+                "anglas → anglė",
+                "Englishman → Englishwoman"
+              ]
+            ]
+          },
+          {
+            "h": "From: iš + -os",
+            "p": "'Iš' means 'from', and the country name gets the 'of' ending: Anglija → iš Anglijos, Amerika → iš Amerikos, Airija → iš Airijos."
+          },
+          {
+            "h": "In: -e / -uje",
+            "p": "To say 'in a city', the ending changes: Londonas → Londone, Vilnius → Vilniuje."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "L3-1",
+          "title": "Nice to meet you",
+          "items": [
+            {
+              "id": "l3-kuo-tu-vardu",
+              "lithuanian": "Kuo tu vardu?",
+              "english": "What's your name?",
+              "stressed": "Kuõ tù vardù?",
+              "note": "Literally 'by what name are you?'",
+              "alt": [
+                "What is your name?"
+              ]
+            },
+            {
+              "id": "l3-mano-vardas-ema",
+              "lithuanian": "Mano vardas Ema.",
+              "english": "My name is Ema.",
+              "stressed": "Mãno var̃das Ema.",
+              "note": "Swap 'Ema' for your own name!"
+            },
+            {
+              "id": "l3-as-esu",
+              "lithuanian": "Aš esu…",
+              "english": "I am…",
+              "stressed": "Àš esù…"
+            },
+            {
+              "id": "l3-malonu-susipazinti",
+              "lithuanian": "Malonu susipažinti!",
+              "english": "Nice to meet you!",
+              "stressed": "Malonù susipažìnti!",
+              "alt": [
+                "Pleased to meet you!"
+              ]
+            },
+            {
+              "id": "l3-man-taip-pat",
+              "lithuanian": "Man taip pat.",
+              "english": "Me too.",
+              "stressed": "Màn taĩp pàt.",
+              "note": "Use it to reply to 'Malonu susipažinti'.",
+              "alt": [
+                "Likewise."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L3-2",
+          "title": "Where are you from?",
+          "items": [
+            {
+              "id": "l3-is-kur-tu",
+              "lithuanian": "Iš kur tu?",
+              "english": "Where are you from?",
+              "stressed": "Ìš kur̃ tù?"
+            },
+            {
+              "id": "l3-as-is-anglijos",
+              "lithuanian": "Aš iš Anglijos.",
+              "english": "I'm from England.",
+              "stressed": "Àš ìš Ánglijos.",
+              "note": "Other countries: Amerikos (USA), Airijos (Ireland), Škotijos (Scotland), Australijos (Australia).",
+              "alt": [
+                "I am from England."
+              ]
+            },
+            {
+              "id": "l3-as-gyvenu-londone",
+              "lithuanian": "Aš gyvenu Londone.",
+              "english": "I live in London.",
+              "stressed": "Àš gyvenù Londonè."
+            },
+            {
+              "id": "l3-lietuva",
+              "lithuanian": "Lietuva",
+              "english": "Lithuania",
+              "stressed": "Lietuvà"
+            },
+            {
+              "id": "l3-ar-gyveni-vilniuje",
+              "lithuanian": "Ar gyveni Vilniuje?",
+              "english": "Do you live in Vilnius?",
+              "stressed": "Ar̃ gyvenì Vìlniuje?"
+            },
+            {
+              "id": "l3-mano-vaikinas-yra-lietuvis",
+              "lithuanian": "Mano vaikinas yra lietuvis.",
+              "english": "My boyfriend is Lithuanian.",
+              "stressed": "Mãno vaikìnas yrà lietùvis."
+            }
+          ]
+        },
+        {
+          "id": "L3-3",
+          "title": "Languages",
+          "items": [
+            {
+              "id": "l3-ar-kalbi-angliskai",
+              "lithuanian": "Ar kalbi angliškai?",
+              "english": "Do you speak English?",
+              "stressed": "Ar̃ kalbì ángliškai?",
+              "note": "Use 'Ar kalbate angliškai?' to be polite."
+            },
+            {
+              "id": "l3-as-mokausi-lietuviu-kalbos",
+              "lithuanian": "Aš mokausi lietuvių kalbos.",
+              "english": "I'm learning Lithuanian.",
+              "stressed": "Àš mókausi lietùvių kalbõs.",
+              "note": "That's exactly what you're doing right now! 🎉",
+              "alt": [
+                "I am learning Lithuanian."
+              ]
+            },
+            {
+              "id": "l3-truputi",
+              "lithuanian": "Truputį",
+              "english": "A little",
+              "stressed": "Trùputį",
+              "alt": [
+                "A bit"
+              ]
+            },
+            {
+              "id": "l3-nesuprantu",
+              "lithuanian": "Nesuprantu.",
+              "english": "I don't understand.",
+              "stressed": "Nesuprantù.",
+              "alt": [
+                "I do not understand."
+              ]
+            },
+            {
+              "id": "l3-prasau-kalbeti-leciau",
+              "lithuanian": "Prašau kalbėti lėčiau.",
+              "english": "Please speak more slowly.",
+              "stressed": "Prašaũ kalbė́ti lėčiaũ.",
+              "alt": [
+                "Please speak slower."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L3-4",
+          "title": "What do you do?",
+          "items": [
+            {
+              "id": "l3-ka-tu-dirbi",
+              "lithuanian": "Ką tu dirbi?",
+              "english": "What do you do?",
+              "stressed": "Ką̃ tù dirbì?",
+              "note": "Literally 'what do you work?'"
+            },
+            {
+              "id": "l3-as-dirbu-biure",
+              "lithuanian": "Aš dirbu biure.",
+              "english": "I work in an office.",
+              "stressed": "Àš dirbù biurè."
+            },
+            {
+              "id": "l3-as-esu-studente",
+              "lithuanian": "Aš esu studentė.",
+              "english": "I'm a student.",
+              "stressed": "Àš esù studeñtė.",
+              "note": "Feminine form. A male student is 'studentas'.",
+              "alt": [
+                "I am a student."
+              ]
+            },
+            {
+              "id": "l3-as-esu-mokytoja",
+              "lithuanian": "Aš esu mokytoja.",
+              "english": "I'm a teacher.",
+              "stressed": "Àš esù mókytoja.",
+              "note": "Feminine form. A male teacher is 'mokytojas'.",
+              "alt": [
+                "I am a teacher."
+              ]
+            },
+            {
+              "id": "l3-as-esu-slaugytoja",
+              "lithuanian": "Aš esu slaugytoja.",
+              "english": "I'm a nurse.",
+              "stressed": "Àš esù slaugýtoja.",
+              "note": "Feminine form.",
+              "alt": [
+                "I am a nurse."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L3-5",
+          "title": "All about me",
+          "items": [
+            {
+              "id": "l3-as-esu-angle",
+              "lithuanian": "Aš esu anglė.",
+              "english": "I'm English.",
+              "stressed": "Àš esù ánglė.",
+              "note": "Feminine form – an Englishman is 'anglas'.",
+              "alt": [
+                "I am English."
+              ]
+            },
+            {
+              "id": "l3-man-patinka-lietuva",
+              "lithuanian": "Man patinka Lietuva.",
+              "english": "I like Lithuania.",
+              "stressed": "Màn patiñka Lietuvà."
+            },
+            {
+              "id": "l3-ir-tu",
+              "lithuanian": "Ir tu?",
+              "english": "And you?",
+              "stressed": "Ir̃ tù?"
+            },
+            {
+              "id": "l3-puiku",
+              "lithuanian": "Puiku!",
+              "english": "Great!",
+              "stressed": "Puikù!"
+            },
+            {
+              "id": "l3-tu-labai-gerai-kalbi-lietuviskai",
+              "lithuanian": "Tu labai gerai kalbi lietuviškai!",
+              "english": "You speak Lithuanian very well!",
+              "stressed": "Tù labaĩ geraĩ kalbì lietùviškai!",
+              "note": "Get ready to hear this a lot. 😊"
+            }
+          ]
+        }
+      ],
+      "mission": {
+        "id": "M3",
+        "title": "A party with friends",
+        "intro": "You're at a friend's birthday party. Tomas comes over to say hello.",
+        "partner": {
+          "name": "Tomas",
+          "avatar": "🧔"
+        },
+        "turns": [
+          {
+            "them": {
+              "id": "m3-1a-labas-mano-vardas-tomas",
+              "lithuanian": "Labas! Mano vardas Tomas.",
+              "english": "Hi! My name is Tomas.",
+              "stressed": "Lãbas! Mãno var̃das Tòmas."
+            },
+            "reply": {
+              "id": "m3-1b-malonu-susipazinti",
+              "lithuanian": "Malonu susipažinti!",
+              "english": "Nice to meet you!",
+              "stressed": "Malonù susipažìnti!"
+            },
+            "type": "choose",
+            "options": [
+              "Iki rytojaus!",
+              "Aš dirbu biure."
+            ]
+          },
+          {
+            "them": {
+              "id": "m3-2a-man-taip-pat-is-kur-tu",
+              "lithuanian": "Man taip pat. Iš kur tu?",
+              "english": "Me too. Where are you from?",
+              "stressed": "Màn taĩp pàt. Ìš kur̃ tù?"
+            },
+            "reply": {
+              "id": "m3-2b-as-is-anglijos",
+              "lithuanian": "Aš iš Anglijos.",
+              "english": "I'm from England.",
+              "stressed": "Àš ìš Ánglijos."
+            },
+            "type": "build",
+            "options": [
+              "Lietuva",
+              "kur"
+            ],
+            "hint": "I'm from England."
+          },
+          {
+            "them": {
+              "id": "m3-3a-o-ar-kalbi-lietuviskai",
+              "lithuanian": "O! Ar kalbi lietuviškai?",
+              "english": "Oh! Do you speak Lithuanian?",
+              "stressed": "Õ! Ar̃ kalbì lietùviškai?"
+            },
+            "reply": {
+              "id": "m3-3b-truputi-as-mokausi-lietuviu-kalbos",
+              "lithuanian": "Truputį. Aš mokausi lietuvių kalbos.",
+              "english": "A little. I'm learning Lithuanian.",
+              "stressed": "Trùputį. Àš mókausi lietùvių kalbõs."
+            },
+            "type": "choose",
+            "options": [
+              "Ne, aš esu mokytoja.",
+              "Labanakt!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m3-4a-puiku-ka-tu-dirbi",
+              "lithuanian": "Puiku! Ką tu dirbi?",
+              "english": "Great! What do you do?",
+              "stressed": "Puikù! Ką̃ tù dirbì?"
+            },
+            "reply": {
+              "id": "m3-4b-as-dirbu-biure",
+              "lithuanian": "Aš dirbu biure.",
+              "english": "I work in an office.",
+              "stressed": "Àš dirbù biurè."
+            },
+            "type": "choose",
+            "options": [
+              "Aš iš Londono.",
+              "Man taip pat."
+            ]
+          },
+          {
+            "them": {
+              "id": "m3-5a-ar-gyveni-vilniuje",
+              "lithuanian": "Ar gyveni Vilniuje?",
+              "english": "Do you live in Vilnius?",
+              "stressed": "Ar̃ gyvenì Vìlniuje?"
+            },
+            "reply": {
+              "id": "m3-5b-ne-as-gyvenu-londone",
+              "lithuanian": "Ne, aš gyvenu Londone.",
+              "english": "No, I live in London.",
+              "stressed": "Nè, àš gyvenù Londonè."
+            },
+            "type": "choose",
+            "options": [
+              "Taip, aš esu anglė.",
+              "Nesuprantu, ačiū!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m3-6a-tu-labai-gerai-kalbi-lietuviskai",
+              "lithuanian": "Tu labai gerai kalbi lietuviškai!",
+              "english": "You speak Lithuanian very well!",
+              "stressed": "Tù labaĩ geraĩ kalbì lietùviškai!"
+            },
+            "reply": {
+              "id": "m3-6b-labai-aciu",
+              "lithuanian": "Labai ačiū!",
+              "english": "Thank you very much!",
+              "stressed": "Labaĩ ãčiū!"
+            },
+            "type": "choose",
+            "options": [
+              "Prašau kalbėti lėčiau.",
+              "Iš kur tu?"
+            ]
+          },
+          {
+            "them": {
+              "id": "m3-7a-ar-tau-patinka-lietuva",
+              "lithuanian": "Ar tau patinka Lietuva?",
+              "english": "Do you like Lithuania?",
+              "stressed": "Ar̃ táu patiñka Lietuvà?"
+            },
+            "reply": {
+              "id": "m3-7b-taip-man-patinka-lietuva",
+              "lithuanian": "Taip! Man patinka Lietuva.",
+              "english": "Yes! I like Lithuania.",
+              "stressed": "Taĩp! Màn patiñka Lietuvà."
+            },
+            "type": "choose",
+            "options": [
+              "Ne, aš esu studentė.",
+              "Viso gero!"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "title": "Meeting the family",
+      "situation": "Charm his parents: polite greetings, compliments, 'it's delicious!' and thank-yous at the dinner table.",
+      "icon": "🏡",
+      "color": "#FDB913",
+      "badge": {
+        "name": "Family Favourite",
+        "emoji": "🥰"
+      },
+      "grammar": {
+        "title": "Tu or Jūs? Being polite",
+        "sections": [
+          {
+            "h": "Two kinds of 'you'",
+            "p": "'Tu' is for friends, your partner and children. 'Jūs' is polite – use it with his parents and grandparents until they tell you to say 'tu'. 'Jūs' is also the plural 'you all'.",
+            "examples": [
+              [
+                "Kaip tau sekasi?",
+                "How are you? (friend)"
+              ],
+              [
+                "Kaip jums sekasi?",
+                "How are you? (polite)"
+              ]
+            ]
+          },
+          {
+            "h": "Verbs change too",
+            "p": "With 'jūs' the verb ends in -te: tu kalbi → jūs kalbate (you speak), tu gamini → jūs gaminate (you cook)."
+          },
+          {
+            "h": "Ačiū už… = thanks for…",
+            "p": "'Už' means 'for' and is followed by the object form (-ą, -ę, -į): Ačiū už vakarienę (thanks for dinner), Ačiū už kvietimą (thanks for the invitation)."
+          },
+          {
+            "h": "Little-word magic",
+            "p": "Lithuanians love diminutives – endings like -utė, -elis, -ėlė make things small and cute: močiutė (granny), eglutė (little fir tree). Using them sounds warm and friendly."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "L4-1",
+          "title": "Family members",
+          "items": [
+            {
+              "id": "l4-mama",
+              "lithuanian": "mama",
+              "english": "mum",
+              "stressed": "mamà",
+              "alt": [
+                "mom",
+                "mother"
+              ]
+            },
+            {
+              "id": "l4-tetis",
+              "lithuanian": "tėtis",
+              "english": "dad",
+              "stressed": "tė́tis",
+              "alt": [
+                "father"
+              ]
+            },
+            {
+              "id": "l4-sesuo",
+              "lithuanian": "sesuo",
+              "english": "sister",
+              "stressed": "sesuõ"
+            },
+            {
+              "id": "l4-brolis",
+              "lithuanian": "brolis",
+              "english": "brother",
+              "stressed": "brólis"
+            },
+            {
+              "id": "l4-mociute",
+              "lithuanian": "močiutė",
+              "english": "grandma",
+              "stressed": "močiùtė",
+              "alt": [
+                "granny",
+                "grandmother"
+              ]
+            },
+            {
+              "id": "l4-senelis",
+              "lithuanian": "senelis",
+              "english": "grandpa",
+              "stressed": "senẽlis",
+              "alt": [
+                "grandfather"
+              ]
+            },
+            {
+              "id": "l4-seima",
+              "lithuanian": "šeima",
+              "english": "family",
+              "stressed": "šeimà"
+            }
+          ]
+        },
+        {
+          "id": "L4-2",
+          "title": "Polite greetings",
+          "items": [
+            {
+              "id": "l4-labai-malonu-jus-pazinti",
+              "lithuanian": "Labai malonu jus pažinti.",
+              "english": "So nice to meet you.",
+              "stressed": "Labaĩ malonù jùs pažìnti.",
+              "note": "Polite version with 'jus'.",
+              "alt": [
+                "Very nice to meet you."
+              ]
+            },
+            {
+              "id": "l4-kaip-jums-sekasi",
+              "lithuanian": "Kaip jums sekasi?",
+              "english": "How are you?",
+              "stressed": "Kaĩp jùms sẽkasi?",
+              "note": "Polite version of 'Kaip sekasi?'"
+            },
+            {
+              "id": "l4-prasom-uzeiti",
+              "lithuanian": "Prašom užeiti!",
+              "english": "Please come in!",
+              "stressed": "Prãšom užeĩti!"
+            },
+            {
+              "id": "l4-cia-jums",
+              "lithuanian": "Čia jums.",
+              "english": "This is for you.",
+              "stressed": "Čià jùms.",
+              "note": "Say it when you hand over flowers or a gift."
+            },
+            {
+              "id": "l4-aciu-uz-kvietima",
+              "lithuanian": "Ačiū už kvietimą.",
+              "english": "Thank you for the invitation.",
+              "stressed": "Ãčiū ùž kvietìmą.",
+              "alt": [
+                "Thanks for the invitation."
+              ]
+            },
+            {
+              "id": "l4-jusu-namai-labai-grazus",
+              "lithuanian": "Jūsų namai labai gražūs.",
+              "english": "Your home is very beautiful.",
+              "stressed": "Jū́sų namaĩ labaĩ gražū́s.",
+              "note": "'Namai' (home) is always plural.",
+              "alt": [
+                "Your home is beautiful."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L4-3",
+          "title": "At the table",
+          "items": [
+            {
+              "id": "l4-skanaus",
+              "lithuanian": "Skanaus!",
+              "english": "Enjoy your meal!",
+              "stressed": "Skanaũs!",
+              "note": "Said before eating – like 'bon appétit'.",
+              "alt": [
+                "Bon appétit!"
+              ]
+            },
+            {
+              "id": "l4-labai-skanu",
+              "lithuanian": "Labai skanu!",
+              "english": "It's delicious!",
+              "stressed": "Labaĩ skanù!",
+              "note": "The best phrase to know at a Lithuanian table!",
+              "alt": [
+                "Very tasty!",
+                "It's very tasty!"
+              ]
+            },
+            {
+              "id": "l4-ar-galiu-dar",
+              "lithuanian": "Ar galiu dar?",
+              "english": "Can I have more?",
+              "stressed": "Ar̃ galiù dár?"
+            },
+            {
+              "id": "l4-aciu-as-jau-soti",
+              "lithuanian": "Ačiū, aš jau soti.",
+              "english": "Thank you, I'm full.",
+              "stressed": "Ãčiū, àš jaũ sotì.",
+              "note": "Feminine form. A man says 'sotus'."
+            },
+            {
+              "id": "l4-i-sveikata",
+              "lithuanian": "Į sveikatą!",
+              "english": "Cheers!",
+              "stressed": "Į̃ sveĩkatą!",
+              "note": "Literally 'to health!'"
+            },
+            {
+              "id": "l4-prasom-paduoti-druska",
+              "lithuanian": "Prašom paduoti druską.",
+              "english": "Please pass the salt.",
+              "stressed": "Prãšom padúoti drùską."
+            }
+          ]
+        },
+        {
+          "id": "L4-4",
+          "title": "Compliments",
+          "items": [
+            {
+              "id": "l4-jus-labai-gerai-gaminate",
+              "lithuanian": "Jūs labai gerai gaminate!",
+              "english": "You cook very well!",
+              "stressed": "Jū̃s labaĩ geraĩ gamìnate!",
+              "note": "Polite 'you' – perfect for his mum or dad."
+            },
+            {
+              "id": "l4-labai-grazu",
+              "lithuanian": "Labai gražu!",
+              "english": "Very beautiful!",
+              "stressed": "Labaĩ gražù!",
+              "alt": [
+                "Very nice!",
+                "It's beautiful!"
+              ]
+            },
+            {
+              "id": "l4-man-labai-patinka",
+              "lithuanian": "Man labai patinka.",
+              "english": "I like it very much.",
+              "stressed": "Màn labaĩ patiñka.",
+              "alt": [
+                "I really like it."
+              ]
+            },
+            {
+              "id": "l4-jusu-sunus-nuostabus",
+              "lithuanian": "Jūsų sūnus nuostabus.",
+              "english": "Your son is wonderful.",
+              "stressed": "Jū́sų sūnùs nuostabùs.",
+              "note": "A guaranteed way to win his mum over. 😉",
+              "alt": [
+                "Your son is amazing."
+              ]
+            },
+            {
+              "id": "l4-kokios-grazios-geles",
+              "lithuanian": "Kokios gražios gėlės!",
+              "english": "What beautiful flowers!",
+              "stressed": "Kokiõs gražiõs gė̃lės!",
+              "note": "Tip: always bring an odd number of flowers – even numbers are for funerals!"
+            }
+          ]
+        },
+        {
+          "id": "L4-5",
+          "title": "Thank you & goodnight",
+          "items": [
+            {
+              "id": "l4-aciu-uz-vakariene",
+              "lithuanian": "Ačiū už vakarienę.",
+              "english": "Thank you for dinner.",
+              "stressed": "Ãčiū ùž vakariẽnę.",
+              "alt": [
+                "Thanks for dinner."
+              ]
+            },
+            {
+              "id": "l4-aciu-uz-viska",
+              "lithuanian": "Ačiū už viską.",
+              "english": "Thank you for everything.",
+              "stressed": "Ãčiū ùž vìską.",
+              "alt": [
+                "Thanks for everything."
+              ]
+            },
+            {
+              "id": "l4-buvo-labai-smagu",
+              "lithuanian": "Buvo labai smagu.",
+              "english": "It was really lovely.",
+              "stressed": "Bùvo labaĩ smagù.",
+              "alt": [
+                "It was a lot of fun.",
+                "It was really fun."
+              ]
+            },
+            {
+              "id": "l4-iki-kito-karto",
+              "lithuanian": "Iki kito karto!",
+              "english": "Until next time!",
+              "stressed": "Ikì kìto kar̃to!",
+              "alt": [
+                "See you next time!"
+              ]
+            },
+            {
+              "id": "l4-aciu-kad-atejai",
+              "lithuanian": "Ačiū, kad atėjai!",
+              "english": "Thanks for coming!",
+              "stressed": "Ãčiū, kàd atė̃jai!"
+            }
+          ]
+        }
+      ],
+      "mission": {
+        "id": "M4",
+        "title": "Dinner with his parents",
+        "intro": "The big day! You arrive at his parents' home with flowers. His mum opens the door…",
+        "partner": {
+          "name": "His mum",
+          "avatar": "👩‍🦳"
+        },
+        "turns": [
+          {
+            "them": {
+              "id": "m4-1a-labas-vakaras-prasom-uzeiti",
+              "lithuanian": "Labas vakaras! Prašom užeiti!",
+              "english": "Good evening! Please come in!",
+              "stressed": "Lãbas vãkaras! Prãšom užeĩti!"
+            },
+            "reply": {
+              "id": "m4-1b-labas-vakaras-cia-jums",
+              "lithuanian": "Labas vakaras! Čia jums.",
+              "english": "Good evening! This is for you.",
+              "stressed": "Lãbas vãkaras! Čià jùms."
+            },
+            "type": "choose",
+            "options": [
+              "Labanakt! Iki!",
+              "Ačiū, aš jau soti."
+            ]
+          },
+          {
+            "them": {
+              "id": "m4-2a-aciu-kokios-grazios-geles",
+              "lithuanian": "Ačiū! Kokios gražios gėlės!",
+              "english": "Thank you! What beautiful flowers!",
+              "stressed": "Ãčiū! Kokiõs gražiõs gė̃lės!"
+            },
+            "reply": {
+              "id": "m4-2b-labai-malonu-jus-pazinti",
+              "lithuanian": "Labai malonu jus pažinti.",
+              "english": "So nice to meet you.",
+              "stressed": "Labaĩ malonù jùs pažìnti."
+            },
+            "type": "choose",
+            "options": [
+              "Skanaus!",
+              "Iš kur tu?"
+            ]
+          },
+          {
+            "them": {
+              "id": "m4-3a-mums-taip-pat-prasom-sestis",
+              "lithuanian": "Mums taip pat! Prašom sėstis.",
+              "english": "Us too! Please sit down.",
+              "stressed": "Mùms taĩp pàt! Prãšom sė́stis."
+            },
+            "reply": {
+              "id": "m4-3b-aciu-uz-kvietima",
+              "lithuanian": "Ačiū už kvietimą.",
+              "english": "Thank you for the invitation.",
+              "stressed": "Ãčiū ùž kvietìmą."
+            },
+            "type": "build",
+            "options": [
+              "vakarienę",
+              "labai"
+            ],
+            "hint": "Thank you for the invitation."
+          },
+          {
+            "them": {
+              "id": "m4-4a-skanaus",
+              "lithuanian": "Skanaus!",
+              "english": "Enjoy your meal!",
+              "stressed": "Skanaũs!"
+            },
+            "reply": {
+              "id": "m4-4b-aciu-labai-skanu",
+              "lithuanian": "Ačiū! Labai skanu!",
+              "english": "Thanks! It's delicious!",
+              "stressed": "Ãčiū! Labaĩ skanù!"
+            },
+            "type": "choose",
+            "options": [
+              "Iki kito karto!",
+              "Grynais."
+            ]
+          },
+          {
+            "them": {
+              "id": "m4-5a-ar-nori-dar-cepelinu",
+              "lithuanian": "Ar nori dar cepelinų?",
+              "english": "Would you like more cepelinai?",
+              "stressed": "Ar̃ nóri dár cepelìnų?"
+            },
+            "reply": {
+              "id": "m4-5b-aciu-as-jau-soti",
+              "lithuanian": "Ačiū, aš jau soti.",
+              "english": "Thank you, I'm full.",
+              "stressed": "Ãčiū, àš jaũ sotì."
+            },
+            "type": "choose",
+            "options": [
+              "Trys eurai.",
+              "Mano vardas Ema."
+            ]
+          },
+          {
+            "them": {
+              "id": "m4-6a-i-sveikata",
+              "lithuanian": "Į sveikatą!",
+              "english": "Cheers!",
+              "stressed": "Į̃ sveĩkatą!"
+            },
+            "reply": {
+              "id": "m4-6b-i-sveikata",
+              "lithuanian": "Į sveikatą!",
+              "english": "Cheers!",
+              "stressed": "Į̃ sveĩkatą!"
+            },
+            "type": "choose",
+            "options": [
+              "Atsiprašau!",
+              "Labas rytas!"
+            ],
+            "speaker": {
+              "name": "His dad",
+              "avatar": "👨‍🦳"
+            }
+          },
+          {
+            "them": {
+              "id": "m4-7a-ar-tau-patiko",
+              "lithuanian": "Ar tau patiko?",
+              "english": "Did you like it?",
+              "stressed": "Ar̃ táu patìko?"
+            },
+            "reply": {
+              "id": "m4-7b-jus-labai-gerai-gaminate",
+              "lithuanian": "Jūs labai gerai gaminate!",
+              "english": "You cook very well!",
+              "stressed": "Jū̃s labaĩ geraĩ gamìnate!"
+            },
+            "type": "choose",
+            "options": [
+              "Nesuprantu, atsiprašau.",
+              "Su pienu, prašau."
+            ]
+          },
+          {
+            "them": {
+              "id": "m4-8a-aciu-kad-atejai",
+              "lithuanian": "Ačiū, kad atėjai!",
+              "english": "Thanks for coming!",
+              "stressed": "Ãčiū, kàd atė̃jai!"
+            },
+            "reply": {
+              "id": "m4-8b-aciu-uz-vakariene",
+              "lithuanian": "Ačiū už vakarienę.",
+              "english": "Thank you for dinner.",
+              "stressed": "Ãčiū ùž vakariẽnę."
+            },
+            "type": "build",
+            "options": [
+              "viską",
+              "kvietimą"
+            ],
+            "hint": "Thank you for dinner."
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "title": "Shop & market",
+      "situation": "Buy food at the market: quantities, sizes, colours and 'how much is it?'",
+      "icon": "🧺",
+      "color": "#006A44",
+      "badge": {
+        "name": "Market Pro",
+        "emoji": "🍓"
+      },
+      "grammar": {
+        "title": "'A kilo OF apples'",
+        "sections": [
+          {
+            "h": "Quantities use the 'of' form",
+            "p": "After amounts like kilogramas (kilo), pusė (half), daug (a lot) or mažai (a little), the food word takes the 'of' ending (the genitive).",
+            "examples": [
+              [
+                "obuoliai → kilogramas obuolių",
+                "apples → a kilo of apples"
+              ],
+              [
+                "duona → daug duonos",
+                "bread → a lot of bread"
+              ]
+            ]
+          },
+          {
+            "h": "Plural 'of' ends in -ų",
+            "p": "For plurals, the 'of' ending is almost always -ų: braškės → braškių, bulvės → bulvių. Easy to spot!"
+          },
+          {
+            "h": "Ar = yes/no question",
+            "p": "Put 'ar' in front of a sentence to make a yes/no question. Jūs turite braškių (you have strawberries) → Ar turite braškių? (Do you have strawberries?)"
+          },
+          {
+            "h": "Colours change with the word",
+            "p": "Adjectives match the noun: raudonas obuolys (a red apple, masculine) but raudona suknelė (a red dress, feminine). Flag colours: geltona, žalia, raudona!"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "L5-1",
+          "title": "Food words",
+          "items": [
+            {
+              "id": "l5-duona",
+              "lithuanian": "duona",
+              "english": "bread",
+              "stressed": "dúona",
+              "note": "Dark rye bread is a Lithuanian staple."
+            },
+            {
+              "id": "l5-pienas",
+              "lithuanian": "pienas",
+              "english": "milk",
+              "stressed": "píenas"
+            },
+            {
+              "id": "l5-suris",
+              "lithuanian": "sūris",
+              "english": "cheese",
+              "stressed": "sū́ris"
+            },
+            {
+              "id": "l5-obuoliai",
+              "lithuanian": "obuoliai",
+              "english": "apples",
+              "stressed": "obuoliaĩ"
+            },
+            {
+              "id": "l5-bulves",
+              "lithuanian": "bulvės",
+              "english": "potatoes",
+              "stressed": "bùlvės",
+              "note": "Lithuanians LOVE potatoes – they're in almost every dish."
+            },
+            {
+              "id": "l5-mesa",
+              "lithuanian": "mėsa",
+              "english": "meat",
+              "stressed": "mėsà"
+            },
+            {
+              "id": "l5-zuvis",
+              "lithuanian": "žuvis",
+              "english": "fish",
+              "stressed": "žuvìs"
+            }
+          ]
+        },
+        {
+          "id": "L5-2",
+          "title": "At the market",
+          "items": [
+            {
+              "id": "l5-ar-turite-braskiu",
+              "lithuanian": "Ar turite braškių?",
+              "english": "Do you have strawberries?",
+              "stressed": "Ar̃ tùrite brãškių?",
+              "alt": [
+                "Have you got strawberries?"
+              ]
+            },
+            {
+              "id": "l5-viena-kilograma-prasau",
+              "lithuanian": "Vieną kilogramą, prašau.",
+              "english": "One kilo, please.",
+              "stressed": "Víeną kilogrãmą, prašaũ.",
+              "alt": [
+                "One kilogram, please."
+              ]
+            },
+            {
+              "id": "l5-puse-kilogramo-prasau",
+              "lithuanian": "Pusę kilogramo, prašau.",
+              "english": "Half a kilo, please.",
+              "stressed": "Pùsę kilogrãmo, prašaũ."
+            },
+            {
+              "id": "l5-kilograma-bulviu-prasau",
+              "lithuanian": "Kilogramą bulvių, prašau.",
+              "english": "A kilo of potatoes, please.",
+              "stressed": "Kilogrãmą bùlvių, prašaũ."
+            },
+            {
+              "id": "l5-sita",
+              "lithuanian": "Šitą",
+              "english": "This one",
+              "stressed": "Šìtą"
+            },
+            {
+              "id": "l5-kiek-kainuoja-obuoliai",
+              "lithuanian": "Kiek kainuoja obuoliai?",
+              "english": "How much are the apples?",
+              "stressed": "Kíek kainúoja obuoliaĩ?"
+            }
+          ]
+        },
+        {
+          "id": "L5-3",
+          "title": "How much & how many",
+          "items": [
+            {
+              "id": "l5-daug",
+              "lithuanian": "daug",
+              "english": "a lot",
+              "stressed": "daũg",
+              "alt": [
+                "lots",
+                "many",
+                "much"
+              ]
+            },
+            {
+              "id": "l5-mazai",
+              "lithuanian": "mažai",
+              "english": "a little",
+              "stressed": "mažaĩ",
+              "alt": [
+                "not much",
+                "few"
+              ]
+            },
+            {
+              "id": "l5-dar",
+              "lithuanian": "dar",
+              "english": "more",
+              "stressed": "dár",
+              "alt": [
+                "still"
+              ]
+            },
+            {
+              "id": "l5-uztenka-aciu",
+              "lithuanian": "Užtenka, ačiū.",
+              "english": "That's enough, thanks.",
+              "stressed": "Užteñka, ãčiū."
+            },
+            {
+              "id": "l5-ar-reikia-maiselio",
+              "lithuanian": "Ar reikia maišelio?",
+              "english": "Do you need a bag?",
+              "stressed": "Ar̃ reĩkia maišẽlio?"
+            },
+            {
+              "id": "l5-ne-aciu-turiu",
+              "lithuanian": "Ne, ačiū, turiu.",
+              "english": "No thanks, I have one.",
+              "stressed": "Nè, ãčiū, turiù."
+            }
+          ]
+        },
+        {
+          "id": "L5-4",
+          "title": "Colours & sizes",
+          "items": [
+            {
+              "id": "l5-geltonas",
+              "lithuanian": "geltonas",
+              "english": "yellow",
+              "stressed": "geltónas",
+              "note": "Yellow, green, red – the Lithuanian flag! 🇱🇹"
+            },
+            {
+              "id": "l5-zalias",
+              "lithuanian": "žalias",
+              "english": "green",
+              "stressed": "žãlias"
+            },
+            {
+              "id": "l5-raudonas",
+              "lithuanian": "raudonas",
+              "english": "red",
+              "stressed": "raudónas"
+            },
+            {
+              "id": "l5-didelis",
+              "lithuanian": "didelis",
+              "english": "big",
+              "stressed": "dìdelis",
+              "alt": [
+                "large"
+              ]
+            },
+            {
+              "id": "l5-mazas",
+              "lithuanian": "mažas",
+              "english": "small",
+              "stressed": "mãžas",
+              "alt": [
+                "little"
+              ]
+            },
+            {
+              "id": "l5-per-didelis",
+              "lithuanian": "Per didelis.",
+              "english": "Too big.",
+              "stressed": "Per̃ dìdelis."
+            },
+            {
+              "id": "l5-ar-turite-mazesni",
+              "lithuanian": "Ar turite mažesnį?",
+              "english": "Do you have a smaller one?",
+              "stressed": "Ar̃ tùrite mažèsnį?"
+            }
+          ]
+        },
+        {
+          "id": "L5-5",
+          "title": "Buying it",
+          "items": [
+            {
+              "id": "l5-kiek-tai-kainuoja",
+              "lithuanian": "Kiek tai kainuoja?",
+              "english": "How much does this cost?",
+              "stressed": "Kíek taĩ kainúoja?",
+              "alt": [
+                "How much is this?"
+              ]
+            },
+            {
+              "id": "l5-tai-per-brangu",
+              "lithuanian": "Tai per brangu.",
+              "english": "That's too expensive.",
+              "stressed": "Taĩ per̃ brangù.",
+              "note": "Haggling a little is fine at the market. 😉"
+            },
+            {
+              "id": "l5-pigu",
+              "lithuanian": "Pigu!",
+              "english": "Cheap!",
+              "stressed": "Pigù!"
+            },
+            {
+              "id": "l5-as-paimsiu",
+              "lithuanian": "Aš paimsiu.",
+              "english": "I'll take it.",
+              "stressed": "Àš paim̃siu.",
+              "alt": [
+                "I will take it."
+              ]
+            },
+            {
+              "id": "l5-kortele-ar-grynais",
+              "lithuanian": "Kortele ar grynais?",
+              "english": "Card or cash?",
+              "stressed": "Kortelè ar̃ grynaĩs?"
+            },
+            {
+              "id": "l5-grazios-dienos",
+              "lithuanian": "Gražios dienos!",
+              "english": "Have a nice day!",
+              "stressed": "Gražiõs dienõs!",
+              "alt": [
+                "Have a lovely day!"
+              ]
+            }
+          ]
+        }
+      ],
+      "mission": {
+        "id": "M5",
+        "title": "At the Halės market",
+        "intro": "Saturday morning at Vilnius' Halės market. Buy strawberries and potatoes – and maybe get a better price!",
+        "partner": {
+          "name": "Seller",
+          "avatar": "👨‍🌾"
+        },
+        "turns": [
+          {
+            "them": {
+              "id": "m5-1a-laba-diena-ko-jums",
+              "lithuanian": "Laba diena! Ko jums?",
+              "english": "Good day! What can I get you?",
+              "stressed": "Labà dienà! Kõ jùms?"
+            },
+            "reply": {
+              "id": "m5-1b-ar-turite-braskiu",
+              "lithuanian": "Ar turite braškių?",
+              "english": "Do you have strawberries?",
+              "stressed": "Ar̃ tùrite brãškių?"
+            },
+            "type": "choose",
+            "options": [
+              "Per didelis.",
+              "Ne, ačiū, turiu."
+            ]
+          },
+          {
+            "them": {
+              "id": "m5-2a-taip-sviezios-braskes-kiek-norite",
+              "lithuanian": "Taip, šviežios braškės! Kiek norite?",
+              "english": "Yes, fresh strawberries! How much would you like?",
+              "stressed": "Taĩp, šviežiõs brãškės! Kíek nórite?"
+            },
+            "reply": {
+              "id": "m5-2b-puse-kilogramo-prasau",
+              "lithuanian": "Pusę kilogramo, prašau.",
+              "english": "Half a kilo, please.",
+              "stressed": "Pùsę kilogrãmo, prašaũ."
+            },
+            "type": "build",
+            "options": [
+              "vieną",
+              "bulvių"
+            ],
+            "hint": "Half a kilo, please."
+          },
+          {
+            "them": {
+              "id": "m5-3a-dar-ko-nors",
+              "lithuanian": "Dar ko nors?",
+              "english": "Anything else?",
+              "stressed": "Dár kõ nórs?"
+            },
+            "reply": {
+              "id": "m5-3b-kilograma-bulviu-prasau",
+              "lithuanian": "Kilogramą bulvių, prašau.",
+              "english": "A kilo of potatoes, please.",
+              "stressed": "Kilogrãmą bùlvių, prašaũ."
+            },
+            "type": "choose",
+            "options": [
+              "Gražios dienos!",
+              "Mažas."
+            ]
+          },
+          {
+            "them": {
+              "id": "m5-4a-prasom-ar-reikia-maiselio",
+              "lithuanian": "Prašom. Ar reikia maišelio?",
+              "english": "Here you go. Do you need a bag?",
+              "stressed": "Prãšom. Ar̃ reĩkia maišẽlio?"
+            },
+            "reply": {
+              "id": "m5-4b-ne-aciu-turiu",
+              "lithuanian": "Ne, ačiū, turiu.",
+              "english": "No thanks, I have one.",
+              "stressed": "Nè, ãčiū, turiù."
+            },
+            "type": "choose",
+            "options": [
+              "Taip, žuvis.",
+              "Labas vakaras!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m5-5a-septyni-eurai",
+              "lithuanian": "Septyni eurai.",
+              "english": "Seven euros.",
+              "stressed": "Septynì eũrai."
+            },
+            "reply": {
+              "id": "m5-5b-tai-per-brangu",
+              "lithuanian": "Tai per brangu!",
+              "english": "That's too expensive!",
+              "stressed": "Taĩ per̃ brangù!"
+            },
+            "type": "choose",
+            "options": [
+              "Aš esu anglė!",
+              "Užtenka, ačiū."
+            ]
+          },
+          {
+            "them": {
+              "id": "m5-6a-gerai-gerai-sesi-eurai",
+              "lithuanian": "Gerai, gerai… Šeši eurai.",
+              "english": "Okay, okay… Six euros.",
+              "stressed": "Geraĩ, geraĩ… Šešì eũrai."
+            },
+            "reply": {
+              "id": "m5-6b-puiku-as-paimsiu",
+              "lithuanian": "Puiku! Aš paimsiu.",
+              "english": "Great! I'll take it.",
+              "stressed": "Puikù! Àš paim̃siu."
+            },
+            "type": "choose",
+            "options": [
+              "Ar turite mažesnį?",
+              "Nesuprantu."
+            ]
+          },
+          {
+            "them": {
+              "id": "m5-7a-aciu-grazios-dienos",
+              "lithuanian": "Ačiū! Gražios dienos!",
+              "english": "Thank you! Have a nice day!",
+              "stressed": "Ãčiū! Gražiõs dienõs!"
+            },
+            "reply": {
+              "id": "m5-7b-aciu-jums-taip-pat",
+              "lithuanian": "Ačiū, jums taip pat!",
+              "english": "Thanks, you too!",
+              "stressed": "Ãčiū, jùms taĩp pàt!"
+            },
+            "type": "choose",
+            "options": [
+              "Kiek kainuoja?",
+              "Pigu!"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "title": "Getting around",
+      "situation": "Find your way: places in the city, directions, buses, taxis and train tickets.",
+      "icon": "🚌",
+      "color": "#C1272D",
+      "badge": {
+        "name": "City Explorer",
+        "emoji": "🧭"
+      },
+      "grammar": {
+        "title": "'To' and 'in' places",
+        "sections": [
+          {
+            "h": "Į = to (a place)",
+            "p": "'Į' means 'to' or 'into'. The place gets the object ending -ą / -ę / -į.",
+            "examples": [
+              [
+                "centras → į centrą",
+                "the centre → to the centre"
+              ],
+              [
+                "Kaunas → į Kauną",
+                "Kaunas → to Kaunas"
+              ],
+              [
+                "oro uostas → į oro uostą",
+                "airport → to the airport"
+              ]
+            ]
+          },
+          {
+            "h": "In a place: -e / -yje / -uje",
+            "p": "To say where something is, the place word changes its ending: centras → centre (in the centre), stotis → stotyje (at the station), Vilnius → Vilniuje."
+          },
+          {
+            "h": "Polite commands end in -kite",
+            "p": "Directions from strangers usually use the polite form: eikite (go), pasukite (turn), sustokite (stop). To a friend it would be eik, pasuk, sustok."
+          },
+          {
+            "h": "Kur? = where?",
+            "p": "'Kur yra…?' (Where is…?) + any place word gets you almost anywhere. Kur yra tualetas? is a phrase worth its weight in gold."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "L6-1",
+          "title": "Places in the city",
+          "items": [
+            {
+              "id": "l6-stotis",
+              "lithuanian": "stotis",
+              "english": "station",
+              "stressed": "stotìs"
+            },
+            {
+              "id": "l6-oro-uostas",
+              "lithuanian": "oro uostas",
+              "english": "airport",
+              "stressed": "óro úostas",
+              "note": "Literally 'air harbour'."
+            },
+            {
+              "id": "l6-viesbutis",
+              "lithuanian": "viešbutis",
+              "english": "hotel",
+              "stressed": "viẽšbutis"
+            },
+            {
+              "id": "l6-parduotuve",
+              "lithuanian": "parduotuvė",
+              "english": "shop",
+              "stressed": "parduotùvė",
+              "alt": [
+                "store"
+              ]
+            },
+            {
+              "id": "l6-senamiestis",
+              "lithuanian": "senamiestis",
+              "english": "old town",
+              "stressed": "senãmiestis",
+              "note": "Vilnius' old town is a UNESCO World Heritage site."
+            },
+            {
+              "id": "l6-baznycia",
+              "lithuanian": "bažnyčia",
+              "english": "church",
+              "stressed": "bažnýčia"
+            },
+            {
+              "id": "l6-centras",
+              "lithuanian": "centras",
+              "english": "centre",
+              "stressed": "ceñtras",
+              "alt": [
+                "center",
+                "city centre"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L6-2",
+          "title": "Where is…?",
+          "items": [
+            {
+              "id": "l6-kur-yra-stotis",
+              "lithuanian": "Kur yra stotis?",
+              "english": "Where is the station?",
+              "stressed": "Kur̃ yrà stotìs?"
+            },
+            {
+              "id": "l6-kur-yra-tualetas",
+              "lithuanian": "Kur yra tualetas?",
+              "english": "Where is the toilet?",
+              "stressed": "Kur̃ yrà tualètas?",
+              "alt": [
+                "Where is the bathroom?"
+              ]
+            },
+            {
+              "id": "l6-ar-toli",
+              "lithuanian": "Ar toli?",
+              "english": "Is it far?",
+              "stressed": "Ar̃ tolì?"
+            },
+            {
+              "id": "l6-netoli",
+              "lithuanian": "Netoli.",
+              "english": "Not far.",
+              "stressed": "Netolì."
+            },
+            {
+              "id": "l6-cia",
+              "lithuanian": "čia",
+              "english": "here",
+              "stressed": "čià"
+            },
+            {
+              "id": "l6-ten",
+              "lithuanian": "ten",
+              "english": "there",
+              "stressed": "teñ"
+            },
+            {
+              "id": "l6-ar-galiu-jums-padeti",
+              "lithuanian": "Ar galiu jums padėti?",
+              "english": "Can I help you?",
+              "stressed": "Ar̃ galiù jùms padė́ti?"
+            }
+          ]
+        },
+        {
+          "id": "L6-3",
+          "title": "Directions",
+          "items": [
+            {
+              "id": "l6-i-kaire",
+              "lithuanian": "į kairę",
+              "english": "to the left",
+              "stressed": "į̃ kaĩrę",
+              "alt": [
+                "left"
+              ]
+            },
+            {
+              "id": "l6-i-desine",
+              "lithuanian": "į dešinę",
+              "english": "to the right",
+              "stressed": "į̃ dẽšinę",
+              "alt": [
+                "right"
+              ]
+            },
+            {
+              "id": "l6-tiesiai",
+              "lithuanian": "tiesiai",
+              "english": "straight ahead",
+              "stressed": "tiẽsiai",
+              "alt": [
+                "straight on"
+              ]
+            },
+            {
+              "id": "l6-pasukite-i-kaire",
+              "lithuanian": "Pasukite į kairę.",
+              "english": "Turn left.",
+              "stressed": "Pasùkite į̃ kaĩrę."
+            },
+            {
+              "id": "l6-eikite-tiesiai",
+              "lithuanian": "Eikite tiesiai.",
+              "english": "Go straight on.",
+              "stressed": "Eĩkite tiẽsiai.",
+              "alt": [
+                "Go straight ahead."
+              ]
+            },
+            {
+              "id": "l6-uz-kampo",
+              "lithuanian": "Už kampo.",
+              "english": "Around the corner.",
+              "stressed": "Ùž kam̃po."
+            }
+          ]
+        },
+        {
+          "id": "L6-4",
+          "title": "Bus & taxi",
+          "items": [
+            {
+              "id": "l6-autobusas",
+              "lithuanian": "autobusas",
+              "english": "bus",
+              "stressed": "autobùsas"
+            },
+            {
+              "id": "l6-taksi",
+              "lithuanian": "taksi",
+              "english": "taxi",
+              "stressed": "taksì"
+            },
+            {
+              "id": "l6-troleibusas",
+              "lithuanian": "troleibusas",
+              "english": "trolleybus",
+              "stressed": "troleibùsas",
+              "note": "Vilnius and Kaunas still have electric trolleybuses!"
+            },
+            {
+              "id": "l6-kuris-autobusas-vaziuoja-i-centra",
+              "lithuanian": "Kuris autobusas važiuoja į centrą?",
+              "english": "Which bus goes to the centre?",
+              "stressed": "Kurìs autobùsas važiúoja į̃ ceñtrą?"
+            },
+            {
+              "id": "l6-i-oro-uosta-prasau",
+              "lithuanian": "Į oro uostą, prašau.",
+              "english": "To the airport, please.",
+              "stressed": "Į̃ óro úostą, prašaũ."
+            },
+            {
+              "id": "l6-sustokite-cia-prasau",
+              "lithuanian": "Sustokite čia, prašau.",
+              "english": "Stop here, please.",
+              "stressed": "Sustókite čià, prašaũ.",
+              "alt": [
+                "Please stop here."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L6-5",
+          "title": "Tickets & trains",
+          "items": [
+            {
+              "id": "l6-bilietas",
+              "lithuanian": "bilietas",
+              "english": "ticket",
+              "stressed": "bìlietas"
+            },
+            {
+              "id": "l6-traukinys",
+              "lithuanian": "traukinys",
+              "english": "train",
+              "stressed": "traukinỹs"
+            },
+            {
+              "id": "l6-viena-bilieta-i-kauna-prasau",
+              "lithuanian": "Vieną bilietą į Kauną, prašau.",
+              "english": "One ticket to Kaunas, please.",
+              "stressed": "Víeną bìlietą į̃ Káuną, prašaũ.",
+              "note": "Kaunas is Lithuania's second city."
+            },
+            {
+              "id": "l6-pirmyn-ir-atgal",
+              "lithuanian": "Pirmyn ir atgal.",
+              "english": "Return.",
+              "stressed": "Pirmỹn ir̃ atgàl.",
+              "note": "Literally 'forward and back' – a return ticket.",
+              "alt": [
+                "There and back."
+              ]
+            },
+            {
+              "id": "l6-kiek-kainuoja-bilietas",
+              "lithuanian": "Kiek kainuoja bilietas?",
+              "english": "How much is a ticket?",
+              "stressed": "Kíek kainúoja bìlietas?"
+            },
+            {
+              "id": "l6-is-kurio-perono",
+              "lithuanian": "Iš kurio perono?",
+              "english": "From which platform?",
+              "stressed": "Ìš kurìo peròno?"
+            }
+          ]
+        }
+      ],
+      "mission": {
+        "id": "M6",
+        "title": "Lost in Vilnius",
+        "intro": "You need to catch a train to Kaunas, but where is the station? A kind stranger stops to help.",
+        "partner": {
+          "name": "Stranger",
+          "avatar": "👵"
+        },
+        "turns": [
+          {
+            "them": {
+              "id": "m6-1a-labas-ar-galiu-jums-padeti",
+              "lithuanian": "Labas! Ar galiu jums padėti?",
+              "english": "Hi! Can I help you?",
+              "stressed": "Lãbas! Ar̃ galiù jùms padė́ti?"
+            },
+            "reply": {
+              "id": "m6-1b-taip-prasau-kur-yra-stotis",
+              "lithuanian": "Taip, prašau. Kur yra stotis?",
+              "english": "Yes, please. Where is the station?",
+              "stressed": "Taĩp, prašaũ. Kur̃ yrà stotìs?"
+            },
+            "type": "choose",
+            "options": [
+              "Ne, pirmyn ir atgal.",
+              "Labai skanu!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m6-2a-eikite-tiesiai-tada-i-kaire",
+              "lithuanian": "Eikite tiesiai, tada į kairę.",
+              "english": "Go straight on, then left.",
+              "stressed": "Eĩkite tiẽsiai, tadà į̃ kaĩrę."
+            },
+            "reply": {
+              "id": "m6-2b-ar-toli",
+              "lithuanian": "Ar toli?",
+              "english": "Is it far?",
+              "stressed": "Ar̃ tolì?"
+            },
+            "type": "choose",
+            "options": [
+              "Taksi!",
+              "Ačiū už vakarienę."
+            ]
+          },
+          {
+            "them": {
+              "id": "m6-3a-ne-netoli-penkios-minutes",
+              "lithuanian": "Ne, netoli. Penkios minutės.",
+              "english": "No, not far. Five minutes.",
+              "stressed": "Nè, netolì. Peñkios minùtės."
+            },
+            "reply": {
+              "id": "m6-3b-labai-aciu",
+              "lithuanian": "Labai ačiū!",
+              "english": "Thank you very much!",
+              "stressed": "Labaĩ ãčiū!"
+            },
+            "type": "choose",
+            "options": [
+              "Sustokite čia!",
+              "Kur yra tualetas?"
+            ]
+          },
+          {
+            "them": {
+              "id": "m6-4a-laba-diena-kur-vaziuojate",
+              "lithuanian": "Laba diena! Kur važiuojate?",
+              "english": "Good afternoon! Where are you travelling to?",
+              "stressed": "Labà dienà! Kur̃ važiúojate?"
+            },
+            "reply": {
+              "id": "m6-4b-viena-bilieta-i-kauna-prasau",
+              "lithuanian": "Vieną bilietą į Kauną, prašau.",
+              "english": "One ticket to Kaunas, please.",
+              "stressed": "Víeną bìlietą į̃ Káuną, prašaũ."
+            },
+            "type": "build",
+            "options": [
+              "centrą",
+              "du"
+            ],
+            "speaker": {
+              "name": "Ticket office",
+              "avatar": "🧑‍💼"
+            },
+            "hint": "One ticket to Kaunas, please."
+          },
+          {
+            "them": {
+              "id": "m6-5a-i-viena-puse-ar-pirmyn-ir-atgal",
+              "lithuanian": "Į vieną pusę ar pirmyn ir atgal?",
+              "english": "One way or return?",
+              "stressed": "Į̃ víeną pùsę ar̃ pirmỹn ir̃ atgàl?"
+            },
+            "reply": {
+              "id": "m6-5b-pirmyn-ir-atgal",
+              "lithuanian": "Pirmyn ir atgal.",
+              "english": "Return.",
+              "stressed": "Pirmỹn ir̃ atgàl."
+            },
+            "type": "choose",
+            "options": [
+              "Į kairę.",
+              "Netoli."
+            ],
+            "speaker": {
+              "name": "Ticket office",
+              "avatar": "🧑‍💼"
+            }
+          },
+          {
+            "them": {
+              "id": "m6-6a-dvylika-euru",
+              "lithuanian": "Dvylika eurų.",
+              "english": "Twelve euros.",
+              "stressed": "Dvýlika eũrų."
+            },
+            "reply": {
+              "id": "m6-6b-ar-galiu-moketi-kortele",
+              "lithuanian": "Ar galiu mokėti kortele?",
+              "english": "Can I pay by card?",
+              "stressed": "Ar̃ galiù mokė́ti kortelè?"
+            },
+            "type": "choose",
+            "options": [
+              "Už kampo.",
+              "Iš kur tu?"
+            ],
+            "speaker": {
+              "name": "Ticket office",
+              "avatar": "🧑‍💼"
+            }
+          },
+          {
+            "them": {
+              "id": "m6-7a-zinoma-traukinys-is-antro-perono",
+              "lithuanian": "Žinoma. Traukinys iš antro perono.",
+              "english": "Of course. The train leaves from platform two.",
+              "stressed": "Žìnoma. Traukinỹs ìš añtro peròno."
+            },
+            "reply": {
+              "id": "m6-7b-aciu-viso-gero",
+              "lithuanian": "Ačiū! Viso gero!",
+              "english": "Thanks! Goodbye!",
+              "stressed": "Ãčiū! Vìso gẽro!"
+            },
+            "type": "choose",
+            "options": [
+              "Kur yra stotis?",
+              "Į oro uostą."
+            ],
+            "speaker": {
+              "name": "Ticket office",
+              "avatar": "🧑‍💼"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "title": "Restaurant",
+      "situation": "Eat like a local: cepelinai, kibinai, šaltibarščiai – ordering, during the meal, and asking for the bill.",
+      "icon": "🍽️",
+      "color": "#FDB913",
+      "badge": {
+        "name": "Cepelinai Champion",
+        "emoji": "🥟"
+      },
+      "grammar": {
+        "title": "'I would like…'",
+        "sections": [
+          {
+            "h": "Norėčiau = I would like",
+            "p": "'Norėčiau' is the polite 'I would like'. After it, food usually takes the 'of' ending: cepelinai → norėčiau cepelinų.",
+            "examples": [
+              [
+                "Aš norėčiau cepelinų.",
+                "I'd like cepelinai."
+              ],
+              [
+                "Norėčiau kavos.",
+                "I'd like a coffee."
+              ]
+            ]
+          },
+          {
+            "h": "Man… = for me…",
+            "p": "A quick way to order: 'Man' (for me) + the dish. 'Man šaltibarščių, prašau.' – Šaltibarščiai for me, please."
+          },
+          {
+            "h": "Su / be = with / without",
+            "p": "'Su' (with) and 'be' (without) are everywhere on menus: su grietine (with sour cream), be mėsos (without meat)."
+          },
+          {
+            "h": "Know your dishes",
+            "p": "Cepelinai: big potato dumplings ('zeppelins') with meat, topped with sour cream and bacon. Kibinai: half-moon pastries from Trakai. Šaltibarščiai: bright pink cold beetroot soup with boiled potatoes on the side. Kepta duona: fried rye bread with garlic – the classic beer snack."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "L7-1",
+          "title": "Lithuanian dishes",
+          "items": [
+            {
+              "id": "l7-cepelinai",
+              "lithuanian": "cepelinai",
+              "english": "potato dumplings",
+              "stressed": "cepelinaĩ",
+              "note": "Named after zeppelins because of their shape! Usually filled with meat.",
+              "alt": [
+                "cepelinai",
+                "zeppelins"
+              ]
+            },
+            {
+              "id": "l7-kibinai",
+              "lithuanian": "kibinai",
+              "english": "kibinai pastries",
+              "stressed": "kìbinai",
+              "note": "Half-moon pastries brought to Trakai by the Karaim people.",
+              "alt": [
+                "kibinai",
+                "pastries"
+              ]
+            },
+            {
+              "id": "l7-saltibarsciai",
+              "lithuanian": "šaltibarščiai",
+              "english": "cold beetroot soup",
+              "stressed": "šaltìbarščiai",
+              "note": "Bright pink and served with hot potatoes – a summer favourite.",
+              "alt": [
+                "šaltibarščiai",
+                "beetroot soup"
+              ]
+            },
+            {
+              "id": "l7-bulviniai-blynai",
+              "lithuanian": "bulviniai blynai",
+              "english": "potato pancakes",
+              "stressed": "bùlviniai blỹnai"
+            },
+            {
+              "id": "l7-kepta-duona",
+              "lithuanian": "kepta duona",
+              "english": "fried garlic bread",
+              "stressed": "kèpta dúona",
+              "note": "Fried rye bread with garlic – the classic snack with beer.",
+              "alt": [
+                "fried bread"
+              ]
+            },
+            {
+              "id": "l7-gira",
+              "lithuanian": "gira",
+              "english": "kvass",
+              "stressed": "girà",
+              "note": "A sweet, slightly fizzy drink made from bread.",
+              "alt": [
+                "bread drink"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L7-2",
+          "title": "Getting a table",
+          "items": [
+            {
+              "id": "l7-staliukas-dviem-prasau",
+              "lithuanian": "Staliukas dviem, prašau.",
+              "english": "A table for two, please.",
+              "stressed": "Staliùkas dviẽm, prašaũ."
+            },
+            {
+              "id": "l7-ar-turite-laisva-staliuka",
+              "lithuanian": "Ar turite laisvą staliuką?",
+              "english": "Do you have a free table?",
+              "stressed": "Ar̃ tùrite láisvą staliùką?"
+            },
+            {
+              "id": "l7-meniu-prasau",
+              "lithuanian": "Meniu, prašau.",
+              "english": "The menu, please.",
+              "stressed": "Meniù, prašaũ."
+            },
+            {
+              "id": "l7-ka-rekomenduojate",
+              "lithuanian": "Ką rekomenduojate?",
+              "english": "What do you recommend?",
+              "stressed": "Ką̃ rekomendúojate?"
+            },
+            {
+              "id": "l7-padavejas",
+              "lithuanian": "padavėjas",
+              "english": "waiter",
+              "stressed": "padavė́jas",
+              "note": "A waitress is 'padavėja'."
+            }
+          ]
+        },
+        {
+          "id": "L7-3",
+          "title": "Ordering",
+          "items": [
+            {
+              "id": "l7-as-noreciau-cepelinu",
+              "lithuanian": "Aš norėčiau cepelinų.",
+              "english": "I'd like cepelinai.",
+              "stressed": "Àš norė́čiau cepelìnų.",
+              "alt": [
+                "I would like cepelinai."
+              ]
+            },
+            {
+              "id": "l7-man-saltibarsciu-prasau",
+              "lithuanian": "Man šaltibarščių, prašau.",
+              "english": "Šaltibarščiai for me, please.",
+              "stressed": "Màn šaltìbarščių, prašaũ.",
+              "alt": [
+                "Cold beetroot soup for me, please."
+              ]
+            },
+            {
+              "id": "l7-taure-raudono-vyno-prasau",
+              "lithuanian": "Taurę raudono vyno, prašau.",
+              "english": "A glass of red wine, please.",
+              "stressed": "Taũrę raudóno výno, prašaũ."
+            },
+            {
+              "id": "l7-bokala-alaus",
+              "lithuanian": "Bokalą alaus.",
+              "english": "A glass of beer.",
+              "stressed": "Bokãlą alaũs.",
+              "note": "Lithuanians are proud of their local beers.",
+              "alt": [
+                "A pint of beer."
+              ]
+            },
+            {
+              "id": "l7-su-grietine",
+              "lithuanian": "Su grietine",
+              "english": "With sour cream",
+              "stressed": "Sù grietinè"
+            },
+            {
+              "id": "l7-be-mesos",
+              "lithuanian": "Be mėsos",
+              "english": "Without meat",
+              "stressed": "Bè mėsõs"
+            }
+          ]
+        },
+        {
+          "id": "L7-4",
+          "title": "During the meal",
+          "items": [
+            {
+              "id": "l7-ar-viskas-gerai",
+              "lithuanian": "Ar viskas gerai?",
+              "english": "Is everything okay?",
+              "stressed": "Ar̃ vìskas geraĩ?",
+              "alt": [
+                "Is everything all right?"
+              ]
+            },
+            {
+              "id": "l7-ar-galima-dar-duonos",
+              "lithuanian": "Ar galima dar duonos?",
+              "english": "Could we have more bread?",
+              "stressed": "Ar̃ gãlima dár dúonos?"
+            },
+            {
+              "id": "l7-ar-tai-astru",
+              "lithuanian": "Ar tai aštru?",
+              "english": "Is it spicy?",
+              "stressed": "Ar̃ taĩ aštrù?"
+            },
+            {
+              "id": "l7-sakute",
+              "lithuanian": "šakutė",
+              "english": "fork",
+              "stressed": "šakùtė"
+            },
+            {
+              "id": "l7-peilis",
+              "lithuanian": "peilis",
+              "english": "knife",
+              "stressed": "peĩlis"
+            },
+            {
+              "id": "l7-saukstas",
+              "lithuanian": "šaukštas",
+              "english": "spoon",
+              "stressed": "šaũkštas"
+            }
+          ]
+        },
+        {
+          "id": "L7-5",
+          "title": "The bill",
+          "items": [
+            {
+              "id": "l7-saskaita-prasau",
+              "lithuanian": "Sąskaitą, prašau.",
+              "english": "The bill, please.",
+              "stressed": "Są́skaitą, prašaũ.",
+              "alt": [
+                "The check, please."
+              ]
+            },
+            {
+              "id": "l7-mokesime-atskirai",
+              "lithuanian": "Mokėsime atskirai.",
+              "english": "We'll pay separately.",
+              "stressed": "Mokė́sime atskiraĩ."
+            },
+            {
+              "id": "l7-as-sumokesiu",
+              "lithuanian": "Aš sumokėsiu.",
+              "english": "I'll pay.",
+              "stressed": "Àš sumokė́siu.",
+              "alt": [
+                "I will pay."
+              ]
+            },
+            {
+              "id": "l7-viskas-buvo-puiku",
+              "lithuanian": "Viskas buvo puiku.",
+              "english": "Everything was great.",
+              "stressed": "Vìskas bùvo puikù."
+            },
+            {
+              "id": "l7-arbatpinigiai",
+              "lithuanian": "arbatpinigiai",
+              "english": "tip",
+              "stressed": "arbàtpinigiai",
+              "note": "Literally 'tea money'. Around 10% is a nice tip.",
+              "alt": [
+                "a tip"
+              ]
+            },
+            {
+              "id": "l7-kortele-aciu",
+              "lithuanian": "Kortele, ačiū.",
+              "english": "By card, thanks.",
+              "stressed": "Kortelè, ãčiū."
+            }
+          ]
+        }
+      ],
+      "mission": {
+        "id": "M7",
+        "title": "A Lithuanian feast",
+        "intro": "Date night at a traditional restaurant. Time to try cepelinai!",
+        "partner": {
+          "name": "Waiter",
+          "avatar": "🤵"
+        },
+        "turns": [
+          {
+            "them": {
+              "id": "m7-1a-labas-vakaras-kiek-jusu",
+              "lithuanian": "Labas vakaras! Kiek jūsų?",
+              "english": "Good evening! How many of you?",
+              "stressed": "Lãbas vãkaras! Kíek jū́sų?"
+            },
+            "reply": {
+              "id": "m7-1b-staliukas-dviem-prasau",
+              "lithuanian": "Staliukas dviem, prašau.",
+              "english": "A table for two, please.",
+              "stressed": "Staliùkas dviẽm, prašaũ."
+            },
+            "type": "build",
+            "options": [
+              "meniu",
+              "trys"
+            ],
+            "hint": "A table for two, please."
+          },
+          {
+            "them": {
+              "id": "m7-2a-prasom-stai-meniu",
+              "lithuanian": "Prašom. Štai meniu.",
+              "english": "Here you are. Here's the menu.",
+              "stressed": "Prãšom. Štaĩ meniù."
+            },
+            "reply": {
+              "id": "m7-2b-ka-rekomenduojate",
+              "lithuanian": "Ką rekomenduojate?",
+              "english": "What do you recommend?",
+              "stressed": "Ką̃ rekomendúojate?"
+            },
+            "type": "choose",
+            "options": [
+              "Sąskaitą, prašau.",
+              "Aš sumokėsiu."
+            ]
+          },
+          {
+            "them": {
+              "id": "m7-3a-cepelinai-labai-skanus",
+              "lithuanian": "Cepelinai labai skanūs!",
+              "english": "The cepelinai are very tasty!",
+              "stressed": "Cepelinaĩ labaĩ skanū́s!"
+            },
+            "reply": {
+              "id": "m7-3b-gerai-as-noreciau-cepelinu",
+              "lithuanian": "Gerai, aš norėčiau cepelinų.",
+              "english": "Okay, I'd like cepelinai.",
+              "stressed": "Geraĩ, àš norė́čiau cepelìnų."
+            },
+            "type": "choose",
+            "options": [
+              "Ar tai šakutė?",
+              "Kur yra stotis?"
+            ]
+          },
+          {
+            "them": {
+              "id": "m7-4a-su-grietine",
+              "lithuanian": "Su grietine?",
+              "english": "With sour cream?",
+              "stressed": "Sù grietinè?"
+            },
+            "reply": {
+              "id": "m7-4b-taip-su-grietine",
+              "lithuanian": "Taip, su grietine.",
+              "english": "Yes, with sour cream.",
+              "stressed": "Taĩp, sù grietinè."
+            },
+            "type": "choose",
+            "options": [
+              "Ne, šaukštas.",
+              "Pirmyn ir atgal."
+            ]
+          },
+          {
+            "them": {
+              "id": "m7-5a-ka-gersite",
+              "lithuanian": "Ką gersite?",
+              "english": "What would you like to drink?",
+              "stressed": "Ką̃ ger̃site?"
+            },
+            "reply": {
+              "id": "m7-5b-taure-raudono-vyno-prasau",
+              "lithuanian": "Taurę raudono vyno, prašau.",
+              "english": "A glass of red wine, please.",
+              "stressed": "Taũrę raudóno výno, prašaũ."
+            },
+            "type": "choose",
+            "options": [
+              "Be mėsos.",
+              "Kepta duona."
+            ]
+          },
+          {
+            "them": {
+              "id": "m7-6a-ar-viskas-gerai",
+              "lithuanian": "Ar viskas gerai?",
+              "english": "Is everything okay?",
+              "stressed": "Ar̃ vìskas geraĩ?"
+            },
+            "reply": {
+              "id": "m7-6b-taip-labai-skanu",
+              "lithuanian": "Taip, labai skanu!",
+              "english": "Yes, it's delicious!",
+              "stressed": "Taĩp, labaĩ skanù!"
+            },
+            "type": "choose",
+            "options": [
+              "Ar tai aštru?",
+              "Ne, ačiū, turiu."
+            ]
+          },
+          {
+            "them": {
+              "id": "m7-7a-ar-dar-ko-nors-noresite",
+              "lithuanian": "Ar dar ko nors norėsite?",
+              "english": "Would you like anything else?",
+              "stressed": "Ar̃ dár kõ nórs norė́site?"
+            },
+            "reply": {
+              "id": "m7-7b-saskaita-prasau",
+              "lithuanian": "Sąskaitą, prašau.",
+              "english": "The bill, please.",
+              "stressed": "Są́skaitą, prašaũ."
+            },
+            "type": "build",
+            "options": [
+              "meniu",
+              "staliukas"
+            ],
+            "hint": "The bill, please."
+          },
+          {
+            "them": {
+              "id": "m7-8a-kortele-ar-grynais",
+              "lithuanian": "Kortele ar grynais?",
+              "english": "Card or cash?",
+              "stressed": "Kortelè ar̃ grynaĩs?"
+            },
+            "reply": {
+              "id": "m7-8b-kortele-aciu",
+              "lithuanian": "Kortele, ačiū.",
+              "english": "By card, thanks.",
+              "stressed": "Kortelè, ãčiū."
+            },
+            "type": "choose",
+            "options": [
+              "Su grietine.",
+              "Labanakt!"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "title": "Small talk",
+      "situation": "Chat about the weather, days of the week, the time and weekend plans.",
+      "icon": "☀️",
+      "color": "#006A44",
+      "badge": {
+        "name": "Small Talker",
+        "emoji": "☀️"
+      },
+      "grammar": {
+        "title": "Days, time & 'it'",
+        "sections": [
+          {
+            "h": "Days are numbered",
+            "p": "Most weekdays are just 'first day', 'second day'… pirm-adienis (Monday) = first, antr-adienis (Tuesday) = second, treči-adienis = third, ketvirt-adienis = fourth, penkt-adienis = fifth. Easy!"
+          },
+          {
+            "h": "No 'it' for weather",
+            "p": "English says 'IT is raining'. Lithuanian just says the verb: Lyja (rains), Sninga (snows), Šalta (cold).",
+            "examples": [
+              [
+                "Lyja.",
+                "It's raining."
+              ],
+              [
+                "Šiandien šilta.",
+                "It's warm today."
+              ]
+            ]
+          },
+          {
+            "h": "Telling the time",
+            "p": "Hours use 'first, second, third…' words: Dabar trečia valanda (it's the third hour = 3 o'clock). Kiek valandų? (What time is it?) literally means 'how many hours?'"
+          },
+          {
+            "h": "Going places: einame vs važiuojame",
+            "p": "Lithuanian cares HOW you go: eiti = to go on foot, važiuoti = to go by car, bus or train. Einame į kiną (we're walking to the cinema), Važiuojame prie jūros (we're driving to the sea)."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "L8-1",
+          "title": "Today & tomorrow",
+          "items": [
+            {
+              "id": "l8-siandien",
+              "lithuanian": "šiandien",
+              "english": "today",
+              "stressed": "šiañdien"
+            },
+            {
+              "id": "l8-rytoj",
+              "lithuanian": "rytoj",
+              "english": "tomorrow",
+              "stressed": "rytój"
+            },
+            {
+              "id": "l8-vakar",
+              "lithuanian": "vakar",
+              "english": "yesterday",
+              "stressed": "vãkar"
+            },
+            {
+              "id": "l8-pirmadienis",
+              "lithuanian": "pirmadienis",
+              "english": "Monday",
+              "stressed": "pirmãdienis",
+              "note": "Literally 'first day'."
+            },
+            {
+              "id": "l8-antradienis",
+              "lithuanian": "antradienis",
+              "english": "Tuesday",
+              "stressed": "antrãdienis",
+              "note": "Literally 'second day'."
+            },
+            {
+              "id": "l8-treciadienis",
+              "lithuanian": "trečiadienis",
+              "english": "Wednesday",
+              "stressed": "trečiãdienis"
+            },
+            {
+              "id": "l8-ketvirtadienis",
+              "lithuanian": "ketvirtadienis",
+              "english": "Thursday",
+              "stressed": "ketvirtãdienis"
+            }
+          ]
+        },
+        {
+          "id": "L8-2",
+          "title": "The weekend",
+          "items": [
+            {
+              "id": "l8-penktadienis",
+              "lithuanian": "penktadienis",
+              "english": "Friday",
+              "stressed": "penktãdienis"
+            },
+            {
+              "id": "l8-sestadienis",
+              "lithuanian": "šeštadienis",
+              "english": "Saturday",
+              "stressed": "šeštãdienis"
+            },
+            {
+              "id": "l8-sekmadienis",
+              "lithuanian": "sekmadienis",
+              "english": "Sunday",
+              "stressed": "sekmãdienis"
+            },
+            {
+              "id": "l8-savaitgalis",
+              "lithuanian": "savaitgalis",
+              "english": "weekend",
+              "stressed": "savaĩtgalis",
+              "note": "Literally 'week-end' – just like English!",
+              "alt": [
+                "the weekend"
+              ]
+            },
+            {
+              "id": "l8-kokia-siandien-diena",
+              "lithuanian": "Kokia šiandien diena?",
+              "english": "What day is it today?",
+              "stressed": "Kokià šiañdien dienà?"
+            },
+            {
+              "id": "l8-siandien-penktadienis",
+              "lithuanian": "Šiandien penktadienis!",
+              "english": "Today is Friday!",
+              "stressed": "Šiañdien penktãdienis!",
+              "alt": [
+                "It's Friday today!"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L8-3",
+          "title": "What time is it?",
+          "items": [
+            {
+              "id": "l8-kiek-valandu",
+              "lithuanian": "Kiek valandų?",
+              "english": "What time is it?",
+              "stressed": "Kíek valandų̃?",
+              "note": "Literally 'how many hours?'"
+            },
+            {
+              "id": "l8-dabar-devinta-valanda",
+              "lithuanian": "Dabar devinta valanda.",
+              "english": "It's nine o'clock now.",
+              "stressed": "Dabar̃ devìnta valandà.",
+              "alt": [
+                "It's nine o'clock."
+              ]
+            },
+            {
+              "id": "l8-ryte",
+              "lithuanian": "ryte",
+              "english": "in the morning",
+              "stressed": "rytè"
+            },
+            {
+              "id": "l8-vakare",
+              "lithuanian": "vakare",
+              "english": "in the evening",
+              "stressed": "vakarè"
+            },
+            {
+              "id": "l8-iki-vakaro",
+              "lithuanian": "Iki vakaro!",
+              "english": "See you tonight!",
+              "stressed": "Ikì vãkaro!",
+              "alt": [
+                "See you this evening!"
+              ]
+            },
+            {
+              "id": "l8-as-veluoju",
+              "lithuanian": "Aš vėluoju!",
+              "english": "I'm late!",
+              "stressed": "Àš vėlúoju!",
+              "alt": [
+                "I am late!"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L8-4",
+          "title": "Weather",
+          "items": [
+            {
+              "id": "l8-koks-siandien-oras",
+              "lithuanian": "Koks šiandien oras?",
+              "english": "What's the weather like today?",
+              "stressed": "Kóks šiañdien óras?"
+            },
+            {
+              "id": "l8-salta",
+              "lithuanian": "Šalta.",
+              "english": "It's cold.",
+              "stressed": "Šálta.",
+              "alt": [
+                "Cold."
+              ]
+            },
+            {
+              "id": "l8-silta",
+              "lithuanian": "Šilta.",
+              "english": "It's warm.",
+              "stressed": "Šìlta.",
+              "alt": [
+                "Warm."
+              ]
+            },
+            {
+              "id": "l8-lyja",
+              "lithuanian": "Lyja.",
+              "english": "It's raining.",
+              "stressed": "Lỹja."
+            },
+            {
+              "id": "l8-sninga",
+              "lithuanian": "Sninga.",
+              "english": "It's snowing.",
+              "stressed": "Sniñga."
+            },
+            {
+              "id": "l8-sviecia-saule",
+              "lithuanian": "Šviečia saulė.",
+              "english": "The sun is shining.",
+              "stressed": "Šviẽčia sáulė.",
+              "alt": [
+                "It's sunny."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L8-5",
+          "title": "Weekend plans",
+          "items": [
+            {
+              "id": "l8-ka-veiki-savaitgali",
+              "lithuanian": "Ką veiki savaitgalį?",
+              "english": "What are you doing at the weekend?",
+              "stressed": "Ką̃ veikì savaĩtgalį?"
+            },
+            {
+              "id": "l8-einame-i-kina",
+              "lithuanian": "Einame į kiną.",
+              "english": "We're going to the cinema.",
+              "stressed": "Eĩname į̃ kìną.",
+              "alt": [
+                "We are going to the cinema."
+              ]
+            },
+            {
+              "id": "l8-vaziuojame-prie-juros",
+              "lithuanian": "Važiuojame prie jūros.",
+              "english": "We're going to the seaside.",
+              "stressed": "Važiúojame priẽ jū́ros.",
+              "note": "The Lithuanian seaside: Palanga, Nida and the Curonian Spit. 🌊",
+              "alt": [
+                "We're going to the sea."
+              ]
+            },
+            {
+              "id": "l8-gal-einam-pasivaikscioti",
+              "lithuanian": "Gal einam pasivaikščioti?",
+              "english": "Shall we go for a walk?",
+              "stressed": "Gal̃ eĩnam pasivaikščióti?"
+            },
+            {
+              "id": "l8-puiki-ideja",
+              "lithuanian": "Puiki idėja!",
+              "english": "Great idea!",
+              "stressed": "Puikì idė́ja!"
+            },
+            {
+              "id": "l8-gero-savaitgalio",
+              "lithuanian": "Gero savaitgalio!",
+              "english": "Have a good weekend!",
+              "stressed": "Gẽro savaĩtgalio!",
+              "alt": [
+                "Have a nice weekend!"
+              ]
+            }
+          ]
+        }
+      ],
+      "mission": {
+        "id": "M8",
+        "title": "Chat in the lift",
+        "intro": "Morning, in the lift of your building. The chatty neighbour wants to talk.",
+        "partner": {
+          "name": "Neighbour",
+          "avatar": "👨"
+        },
+        "turns": [
+          {
+            "them": {
+              "id": "m8-1a-labas-rytas-siandien-labai-salta",
+              "lithuanian": "Labas rytas! Šiandien labai šalta.",
+              "english": "Good morning! It's very cold today.",
+              "stressed": "Lãbas rýtas! Šiañdien labaĩ šálta."
+            },
+            "reply": {
+              "id": "m8-1b-taip-ir-sninga",
+              "lithuanian": "Taip, ir sninga!",
+              "english": "Yes, and it's snowing!",
+              "stressed": "Taĩp, ir̃ sniñga!"
+            },
+            "type": "choose",
+            "options": [
+              "Puiki idėja!",
+              "Iki vakaro!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m8-2a-kokia-siandien-diena-penktadienis",
+              "lithuanian": "Kokia šiandien diena? Penktadienis?",
+              "english": "What day is it today? Friday?",
+              "stressed": "Kokià šiañdien dienà? Penktãdienis?"
+            },
+            "reply": {
+              "id": "m8-2b-ne-siandien-ketvirtadienis",
+              "lithuanian": "Ne, šiandien ketvirtadienis.",
+              "english": "No, today is Thursday.",
+              "stressed": "Nè, šiañdien ketvirtãdienis."
+            },
+            "type": "choose",
+            "options": [
+              "Taip, lyja.",
+              "Dabar devinta valanda."
+            ]
+          },
+          {
+            "them": {
+              "id": "m8-3a-a-taip-ka-veiki-savaitgali",
+              "lithuanian": "A, taip! Ką veiki savaitgalį?",
+              "english": "Ah, right! What are you doing at the weekend?",
+              "stressed": "À, taĩp! Ką̃ veikì savaĩtgalį?"
+            },
+            "reply": {
+              "id": "m8-3b-vaziuojame-prie-juros",
+              "lithuanian": "Važiuojame prie jūros.",
+              "english": "We're going to the seaside.",
+              "stressed": "Važiúojame priẽ jū́ros."
+            },
+            "type": "build",
+            "options": [
+              "kiną",
+              "einame"
+            ],
+            "hint": "We're going to the seaside."
+          },
+          {
+            "them": {
+              "id": "m8-4a-prie-juros-ziema",
+              "lithuanian": "Prie jūros? Žiemą?",
+              "english": "To the seaside? In winter?",
+              "stressed": "Priẽ jū́ros? Žiẽmą?"
+            },
+            "reply": {
+              "id": "m8-4b-taip-man-patinka-jura",
+              "lithuanian": "Taip! Man patinka jūra.",
+              "english": "Yes! I like the sea.",
+              "stressed": "Taĩp! Màn patiñka jū́ra."
+            },
+            "type": "choose",
+            "options": [
+              "Ne, rytoj.",
+              "Gero savaitgalio, vakar!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m8-5a-kiek-valandu-as-veluoju",
+              "lithuanian": "Kiek valandų? Aš vėluoju!",
+              "english": "What time is it? I'm late!",
+              "stressed": "Kíek valandų̃? Àš vėlúoju!"
+            },
+            "reply": {
+              "id": "m8-5b-dabar-devinta-valanda",
+              "lithuanian": "Dabar devinta valanda.",
+              "english": "It's nine o'clock now.",
+              "stressed": "Dabar̃ devìnta valandà."
+            },
+            "type": "choose",
+            "options": [
+              "Dabar šeštadienis.",
+              "Šviečia saulė."
+            ]
+          },
+          {
+            "them": {
+              "id": "m8-6a-oi-gero-savaitgalio",
+              "lithuanian": "Oi! Gero savaitgalio!",
+              "english": "Oh! Have a good weekend!",
+              "stressed": "Õi! Gẽro savaĩtgalio!"
+            },
+            "reply": {
+              "id": "m8-6b-aciu-ir-jums",
+              "lithuanian": "Ačiū, ir jums!",
+              "english": "Thanks, you too!",
+              "stressed": "Ãčiū, ir̃ jùms!"
+            },
+            "type": "choose",
+            "options": [
+              "Koks šiandien oras?",
+              "Aš vėluoju!"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "title": "Love & feelings",
+      "situation": "Sweet words for your partner, how you're feeling, and cute texts.",
+      "icon": "💛",
+      "color": "#C1272D",
+      "badge": {
+        "name": "Sweetheart",
+        "emoji": "💛"
+      },
+      "grammar": {
+        "title": "Calling someone sweet names",
+        "sections": [
+          {
+            "h": "The 'calling' ending",
+            "p": "When you call or talk TO someone, Lithuanian changes the ending of their name (the vocative). Tomas → Tomai! Jonas → Jonai! Širdelė → širdele! Saulytė → saulyte!",
+            "examples": [
+              [
+                "Labas, širdele!",
+                "Hi, sweetheart!"
+              ],
+              [
+                "Ačiū, Tomai!",
+                "Thanks, Tomas!"
+              ]
+            ]
+          },
+          {
+            "h": "He vs she words",
+            "p": "Describing yourself as a woman: laiminga (happy), pavargusi (tired), alkana (hungry). Describing him: gražus (handsome), nuostabus (wonderful), mielas (dear)."
+          },
+          {
+            "h": "Word order is flexible",
+            "p": "'Aš tave myliu', 'Myliu tave' and 'Tave myliu' all mean 'I love you'. The endings show who loves whom, so you can move words around for emphasis."
+          },
+          {
+            "h": "Miss you!",
+            "p": "'Pasiilgau tavęs' (I missed you) is what people really say – 'tavęs' is the 'of you' form, because you miss OF someone in Lithuanian."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "L9-1",
+          "title": "Feelings",
+          "items": [
+            {
+              "id": "l9-kaip-jautiesi",
+              "lithuanian": "Kaip jautiesi?",
+              "english": "How are you feeling?",
+              "stressed": "Kaĩp jautíesi?",
+              "alt": [
+                "How do you feel?"
+              ]
+            },
+            {
+              "id": "l9-as-laiminga",
+              "lithuanian": "Aš laiminga.",
+              "english": "I'm happy.",
+              "stressed": "Àš laimìnga.",
+              "note": "Feminine form. He would say 'laimingas'.",
+              "alt": [
+                "I am happy."
+              ]
+            },
+            {
+              "id": "l9-as-pavargusi",
+              "lithuanian": "Aš pavargusi.",
+              "english": "I'm tired.",
+              "stressed": "Àš pavar̃gusi.",
+              "note": "Feminine form. He would say 'pavargęs'.",
+              "alt": [
+                "I am tired."
+              ]
+            },
+            {
+              "id": "l9-as-alkana",
+              "lithuanian": "Aš alkana.",
+              "english": "I'm hungry.",
+              "stressed": "Àš álkana.",
+              "note": "Feminine form. He would say 'alkanas'.",
+              "alt": [
+                "I am hungry."
+              ]
+            },
+            {
+              "id": "l9-man-liudna",
+              "lithuanian": "Man liūdna.",
+              "english": "I'm sad.",
+              "stressed": "Màn liūdnà.",
+              "note": "Literally 'to me it's sad'.",
+              "alt": [
+                "I feel sad."
+              ]
+            },
+            {
+              "id": "l9-viskas-gerai",
+              "lithuanian": "Viskas gerai.",
+              "english": "Everything's fine.",
+              "stressed": "Vìskas geraĩ.",
+              "alt": [
+                "Everything is fine.",
+                "All good."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L9-2",
+          "title": "Sweet words",
+          "items": [
+            {
+              "id": "l9-myliu-tave",
+              "lithuanian": "Myliu tave.",
+              "english": "I love you.",
+              "stressed": "Mýliu tavè.",
+              "note": "The most important phrase in this app. 💛"
+            },
+            {
+              "id": "l9-as-tave-irgi-myliu",
+              "lithuanian": "Aš tave irgi myliu.",
+              "english": "I love you too.",
+              "stressed": "Àš tavè ir̃gi mýliu."
+            },
+            {
+              "id": "l9-sirdele",
+              "lithuanian": "širdele",
+              "english": "sweetheart",
+              "stressed": "širdẽle",
+              "note": "Literally 'little heart'.",
+              "alt": [
+                "darling"
+              ]
+            },
+            {
+              "id": "l9-saulyte",
+              "lithuanian": "saulyte",
+              "english": "sunshine",
+              "stressed": "saulýte",
+              "note": "Literally 'little sun'."
+            },
+            {
+              "id": "l9-mano-brangusis",
+              "lithuanian": "Mano brangusis",
+              "english": "My darling",
+              "stressed": "Mãno brangùsis",
+              "note": "Said to a man. To a woman: 'mano brangioji'.",
+              "alt": [
+                "My dear"
+              ]
+            },
+            {
+              "id": "l9-tu-esi-nuostabus",
+              "lithuanian": "Tu esi nuostabus.",
+              "english": "You are wonderful.",
+              "stressed": "Tù esì nuostabùs.",
+              "note": "Said to a man.",
+              "alt": [
+                "You're wonderful.",
+                "You're amazing."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L9-3",
+          "title": "Missing you",
+          "items": [
+            {
+              "id": "l9-pasiilgau-taves",
+              "lithuanian": "Pasiilgau tavęs.",
+              "english": "I missed you.",
+              "stressed": "Pasiilgaũ tavę̃s.",
+              "alt": [
+                "I miss you."
+              ]
+            },
+            {
+              "id": "l9-as-irgi-taves-pasiilgau",
+              "lithuanian": "Aš irgi tavęs pasiilgau.",
+              "english": "I missed you too.",
+              "stressed": "Àš ir̃gi tavę̃s pasiilgaũ.",
+              "alt": [
+                "I miss you too."
+              ]
+            },
+            {
+              "id": "l9-apkabink-mane",
+              "lithuanian": "Apkabink mane.",
+              "english": "Hug me.",
+              "stressed": "Apkabìnk manè.",
+              "alt": [
+                "Give me a hug."
+              ]
+            },
+            {
+              "id": "l9-buciuoju",
+              "lithuanian": "Bučiuoju!",
+              "english": "Kisses!",
+              "stressed": "Bučiúoju!",
+              "note": "Literally 'I kiss' – a classic way to end a text. 😘",
+              "alt": [
+                "I kiss you!"
+              ]
+            },
+            {
+              "id": "l9-saldziu-sapnu",
+              "lithuanian": "Saldžių sapnų!",
+              "english": "Sweet dreams!",
+              "stressed": "Saldžių̃ sapnų̃!"
+            },
+            {
+              "id": "l9-tu-man-rupi",
+              "lithuanian": "Tu man rūpi.",
+              "english": "I care about you.",
+              "stressed": "Tù màn rūpì."
+            }
+          ]
+        },
+        {
+          "id": "L9-4",
+          "title": "Texting",
+          "items": [
+            {
+              "id": "l9-kur-tu",
+              "lithuanian": "Kur tu?",
+              "english": "Where are you?",
+              "stressed": "Kur̃ tù?"
+            },
+            {
+              "id": "l9-jau-einu",
+              "lithuanian": "Jau einu!",
+              "english": "I'm on my way!",
+              "stressed": "Jaũ einù!",
+              "note": "Literally 'I'm already going'.",
+              "alt": [
+                "Coming!",
+                "On my way!"
+              ]
+            },
+            {
+              "id": "l9-ka-veiki",
+              "lithuanian": "Ką veiki?",
+              "english": "What are you doing?",
+              "stressed": "Ką̃ veikì?",
+              "alt": [
+                "What are you up to?"
+              ]
+            },
+            {
+              "id": "l9-parasyk-man",
+              "lithuanian": "Parašyk man.",
+              "english": "Text me.",
+              "stressed": "Parašýk màn.",
+              "alt": [
+                "Write to me."
+              ]
+            },
+            {
+              "id": "l9-paskambink-man",
+              "lithuanian": "Paskambink man.",
+              "english": "Call me.",
+              "stressed": "Paskambìnk màn."
+            },
+            {
+              "id": "l9-veluoju-atsiprasau",
+              "lithuanian": "Vėluoju, atsiprašau!",
+              "english": "I'm late, sorry!",
+              "stressed": "Vėlúoju, atsiprašaũ!",
+              "alt": [
+                "Running late, sorry!"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L9-5",
+          "title": "Date night",
+          "items": [
+            {
+              "id": "l9-ar-nori-eiti-i-pasimatyma",
+              "lithuanian": "Ar nori eiti į pasimatymą?",
+              "english": "Do you want to go on a date?",
+              "stressed": "Ar̃ nóri eĩti į̃ pasimãtymą?"
+            },
+            {
+              "id": "l9-tu-labai-grazus",
+              "lithuanian": "Tu labai gražus.",
+              "english": "You're very handsome.",
+              "stressed": "Tù labaĩ gražùs.",
+              "note": "Said to a man. To a woman: 'graži'.",
+              "alt": [
+                "You are very handsome."
+              ]
+            },
+            {
+              "id": "l9-as-tavimi-didziuojuosi",
+              "lithuanian": "Aš tavimi didžiuojuosi.",
+              "english": "I'm proud of you.",
+              "stressed": "Àš tavimì didžiúojuosi.",
+              "alt": [
+                "I am proud of you."
+              ]
+            },
+            {
+              "id": "l9-tu-mane-prajuokini",
+              "lithuanian": "Tu mane prajuokini.",
+              "english": "You make me laugh.",
+              "stressed": "Tù manè prajuokinì."
+            },
+            {
+              "id": "l9-su-tavimi-gera",
+              "lithuanian": "Su tavimi gera.",
+              "english": "I feel good with you.",
+              "stressed": "Sù tavimì gerà.",
+              "alt": [
+                "It's nice being with you."
+              ]
+            },
+            {
+              "id": "l9-visada",
+              "lithuanian": "Visada",
+              "english": "Always",
+              "stressed": "Visadà",
+              "alt": [
+                "Forever"
+              ]
+            }
+          ]
+        }
+      ],
+      "mission": {
+        "id": "M9",
+        "title": "Texting your boyfriend",
+        "intro": "Your phone buzzes – it's him! Reply in Lithuanian and make his day. 💛",
+        "partner": {
+          "name": "Him",
+          "avatar": "😍"
+        },
+        "turns": [
+          {
+            "them": {
+              "id": "m9-1a-labas-sirdele-ka-veiki",
+              "lithuanian": "Labas, širdele! Ką veiki?",
+              "english": "Hi, sweetheart! What are you doing?",
+              "stressed": "Lãbas, širdẽle! Ką̃ veikì?"
+            },
+            "reply": {
+              "id": "m9-1b-labas-mokausi-lietuviu-kalbos",
+              "lithuanian": "Labas! Mokausi lietuvių kalbos.",
+              "english": "Hi! I'm learning Lithuanian.",
+              "stressed": "Lãbas! Mókausi lietùvių kalbõs."
+            },
+            "type": "choose",
+            "options": [
+              "Sąskaitą, prašau.",
+              "Paskambink man vakar."
+            ]
+          },
+          {
+            "them": {
+              "id": "m9-2a-saunuole-kaip-jautiesi",
+              "lithuanian": "Šaunuolė! Kaip jautiesi?",
+              "english": "Well done! How are you feeling?",
+              "stressed": "Šaunuõlė! Kaĩp jautíesi?"
+            },
+            "reply": {
+              "id": "m9-2b-as-pavargusi-bet-laiminga",
+              "lithuanian": "Aš pavargusi, bet laiminga.",
+              "english": "I'm tired, but happy.",
+              "stressed": "Àš pavar̃gusi, bèt laimìnga."
+            },
+            "type": "choose",
+            "options": [
+              "Aš esu traukinys.",
+              "Kur yra tualetas?"
+            ]
+          },
+          {
+            "them": {
+              "id": "m9-3a-pasiilgau-taves",
+              "lithuanian": "Pasiilgau tavęs!",
+              "english": "I missed you!",
+              "stressed": "Pasiilgaũ tavę̃s!"
+            },
+            "reply": {
+              "id": "m9-3b-as-irgi-taves-pasiilgau",
+              "lithuanian": "Aš irgi tavęs pasiilgau.",
+              "english": "I missed you too.",
+              "stressed": "Àš ir̃gi tavę̃s pasiilgaũ."
+            },
+            "type": "build",
+            "options": [
+              "myliu",
+              "tave"
+            ],
+            "hint": "I missed you too."
+          },
+          {
+            "them": {
+              "id": "m9-4a-kur-tu-dabar",
+              "lithuanian": "Kur tu dabar?",
+              "english": "Where are you now?",
+              "stressed": "Kur̃ tù dabar̃?"
+            },
+            "reply": {
+              "id": "m9-4b-jau-einu-namo",
+              "lithuanian": "Jau einu namo!",
+              "english": "I'm on my way home!",
+              "stressed": "Jaũ einù namõ!"
+            },
+            "type": "choose",
+            "options": [
+              "Gero savaitgalio!",
+              "Be mėsos."
+            ]
+          },
+          {
+            "them": {
+              "id": "m9-5a-ar-nori-eiti-i-pasimatyma-siandien",
+              "lithuanian": "Ar nori eiti į pasimatymą šiandien?",
+              "english": "Do you want to go on a date today?",
+              "stressed": "Ar̃ nóri eĩti į̃ pasimãtymą šiañdien?"
+            },
+            "reply": {
+              "id": "m9-5b-taip-puiki-ideja",
+              "lithuanian": "Taip! Puiki idėja!",
+              "english": "Yes! Great idea!",
+              "stressed": "Taĩp! Puikì idė́ja!"
+            },
+            "type": "choose",
+            "options": [
+              "Ne, aš alkana… Taip!",
+              "Kiek kainuoja?"
+            ]
+          },
+          {
+            "them": {
+              "id": "m9-6a-myliu-tave",
+              "lithuanian": "Myliu tave!",
+              "english": "I love you!",
+              "stressed": "Mýliu tavè!"
+            },
+            "reply": {
+              "id": "m9-6b-as-tave-irgi-myliu",
+              "lithuanian": "Aš tave irgi myliu.",
+              "english": "I love you too.",
+              "stressed": "Àš tavè ir̃gi mýliu."
+            },
+            "type": "build",
+            "options": [
+              "tavęs",
+              "pasiilgau"
+            ],
+            "hint": "I love you too."
+          },
+          {
+            "them": {
+              "id": "m9-7a-buciuoju-iki-vakaro",
+              "lithuanian": "Bučiuoju! Iki vakaro!",
+              "english": "Kisses! See you tonight!",
+              "stressed": "Bučiúoju! Ikì vãkaro!"
+            },
+            "reply": {
+              "id": "m9-7b-buciuoju-tu-esi-nuostabus",
+              "lithuanian": "Bučiuoju! Tu esi nuostabus.",
+              "english": "Kisses! You are wonderful.",
+              "stressed": "Bučiúoju! Tù esì nuostabùs."
+            },
+            "type": "choose",
+            "options": [
+              "Mokėsime atskirai.",
+              "Labas rytas!"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "title": "Christmas & traditions",
+      "situation": "Kūčios (Christmas Eve), wishes, gifts and toasts with the family.",
+      "icon": "🎄",
+      "color": "#006A44",
+      "badge": {
+        "name": "Kūčios Star",
+        "emoji": "⭐"
+      },
+      "grammar": {
+        "title": "Wishes & Kūčios",
+        "sections": [
+          {
+            "h": "Wishes hide a 'linkiu'",
+            "p": "Greetings like 'Linksmų Kalėdų!' use the 'of' ending because they're short for 'Linkiu linksmų Kalėdų' – 'I wish (you) a merry Christmas'. That's why the endings are -ų.",
+            "examples": [
+              [
+                "Linksmų Kalėdų!",
+                "Merry Christmas!"
+              ],
+              [
+                "Laimingų Naujųjų metų!",
+                "Happy New Year!"
+              ],
+              [
+                "Sveikatos ir laimės!",
+                "Health and happiness!"
+              ]
+            ]
+          },
+          {
+            "h": "Kūčios – the big night",
+            "p": "Christmas Eve (24 December) is the most important family evening. There are traditionally 12 meat-free dishes – one for each month (or apostle). Hay is placed under the white tablecloth, and an empty place is sometimes set for family members who have passed away."
+          },
+          {
+            "h": "What's on the table",
+            "p": "Kūčiukai (little crunchy poppy-seed biscuits) dipped in aguonų pienas (poppy-seed milk), silkė (herring) in many styles, mushrooms, kisielius (cranberry jelly drink), and kalėdaitis – a thin wafer shared at the start of the meal."
+          },
+          {
+            "h": "Fortune-telling (burtai)",
+            "p": "After dinner people pull straws from under the tablecloth: a long straw means a long life, a thick one a rich life. Try it!"
+          },
+          {
+            "h": "Toasts: Už…!",
+            "p": "'Už' + object form = 'to…' in a toast: Už šeimą! (To the family!), Už meilę! (To love!), Už mus! (To us!)"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "L10-1",
+          "title": "Christmas words",
+          "items": [
+            {
+              "id": "l10-kaledos",
+              "lithuanian": "Kalėdos",
+              "english": "Christmas",
+              "stressed": "Kalė́dos"
+            },
+            {
+              "id": "l10-kucios",
+              "lithuanian": "Kūčios",
+              "english": "Christmas Eve supper",
+              "stressed": "Kū́čios",
+              "note": "The family dinner on 24 December – more important than Christmas Day!",
+              "alt": [
+                "Christmas Eve"
+              ]
+            },
+            {
+              "id": "l10-eglute",
+              "lithuanian": "eglutė",
+              "english": "Christmas tree",
+              "stressed": "eglùtė",
+              "note": "Literally 'little fir tree'."
+            },
+            {
+              "id": "l10-dovana",
+              "lithuanian": "dovana",
+              "english": "gift",
+              "stressed": "dovanà",
+              "alt": [
+                "present"
+              ]
+            },
+            {
+              "id": "l10-kaledu-senelis",
+              "lithuanian": "Kalėdų senelis",
+              "english": "Santa Claus",
+              "stressed": "Kalė́dų senẽlis",
+              "note": "Literally 'Christmas Grandpa'.",
+              "alt": [
+                "Father Christmas"
+              ]
+            },
+            {
+              "id": "l10-sniegas",
+              "lithuanian": "sniegas",
+              "english": "snow",
+              "stressed": "sniẽgas"
+            },
+            {
+              "id": "l10-zvake",
+              "lithuanian": "žvakė",
+              "english": "candle",
+              "stressed": "žvãkė"
+            }
+          ]
+        },
+        {
+          "id": "L10-2",
+          "title": "The Kūčios table",
+          "items": [
+            {
+              "id": "l10-dvylika-patiekalu",
+              "lithuanian": "dvylika patiekalų",
+              "english": "twelve dishes",
+              "stressed": "dvýlika pãtiekalų",
+              "note": "One for each month of the year."
+            },
+            {
+              "id": "l10-kuciukai",
+              "lithuanian": "kūčiukai",
+              "english": "poppy-seed biscuits",
+              "stressed": "kūčiùkai",
+              "note": "Small crunchy biscuits – soaked in poppy-seed milk.",
+              "alt": [
+                "kūčiukai"
+              ]
+            },
+            {
+              "id": "l10-aguonu-pienas",
+              "lithuanian": "aguonų pienas",
+              "english": "poppy-seed milk",
+              "stressed": "aguonų̃ píenas"
+            },
+            {
+              "id": "l10-silke",
+              "lithuanian": "silkė",
+              "english": "herring",
+              "stressed": "sìlkė",
+              "note": "There are often several herring dishes on the table."
+            },
+            {
+              "id": "l10-kaledaitis",
+              "lithuanian": "kalėdaitis",
+              "english": "Christmas wafer",
+              "stressed": "kalė́daitis",
+              "note": "A thin wafer shared by everyone at the start of the meal."
+            },
+            {
+              "id": "l10-spanguoliu-kisielius",
+              "lithuanian": "spanguolių kisielius",
+              "english": "cranberry kissel",
+              "stressed": "spanguolių̃ kisieliùs",
+              "note": "A thick, sweet cranberry drink.",
+              "alt": [
+                "cranberry drink"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "L10-3",
+          "title": "Wishes",
+          "items": [
+            {
+              "id": "l10-linksmu-kaledu",
+              "lithuanian": "Linksmų Kalėdų!",
+              "english": "Merry Christmas!",
+              "stressed": "Linksmų̃ Kalė́dų!"
+            },
+            {
+              "id": "l10-laimingu-naujuju-metu",
+              "lithuanian": "Laimingų Naujųjų metų!",
+              "english": "Happy New Year!",
+              "stressed": "Laimìngų Naujų̃jų mẽtų!"
+            },
+            {
+              "id": "l10-ramiu-kuciu",
+              "lithuanian": "Ramių Kūčių!",
+              "english": "A peaceful Christmas Eve!",
+              "stressed": "Ramių̃ Kū́čių!",
+              "note": "The traditional wish on 24 December."
+            },
+            {
+              "id": "l10-graziu-svenciu",
+              "lithuanian": "Gražių švenčių!",
+              "english": "Happy holidays!",
+              "stressed": "Gražių̃ šveñčių!"
+            },
+            {
+              "id": "l10-sveikatos-ir-laimes",
+              "lithuanian": "Sveikatos ir laimės!",
+              "english": "Health and happiness!",
+              "stressed": "Sveĩkatos ir̃ láimės!"
+            }
+          ]
+        },
+        {
+          "id": "L10-4",
+          "title": "Presents",
+          "items": [
+            {
+              "id": "l10-cia-tau-dovana",
+              "lithuanian": "Čia tau dovana.",
+              "english": "Here's a present for you.",
+              "stressed": "Čià táu dovanà.",
+              "alt": [
+                "This is a present for you."
+              ]
+            },
+            {
+              "id": "l10-kokia-grazi-dovana",
+              "lithuanian": "Kokia graži dovana!",
+              "english": "What a lovely present!",
+              "stressed": "Kokià gražì dovanà!",
+              "alt": [
+                "What a beautiful present!"
+              ]
+            },
+            {
+              "id": "l10-aciu-labai-patinka",
+              "lithuanian": "Ačiū, labai patinka!",
+              "english": "Thank you, I love it!",
+              "stressed": "Ãčiū, labaĩ patiñka!",
+              "alt": [
+                "Thanks, I really like it!"
+              ]
+            },
+            {
+              "id": "l10-atidaryk",
+              "lithuanian": "Atidaryk!",
+              "english": "Open it!",
+              "stressed": "Atidarýk!"
+            },
+            {
+              "id": "l10-tai-staigmena",
+              "lithuanian": "Tai staigmena.",
+              "english": "It's a surprise.",
+              "stressed": "Taĩ staigmenà."
+            },
+            {
+              "id": "l10-nereikejo",
+              "lithuanian": "Nereikėjo!",
+              "english": "You shouldn't have!",
+              "stressed": "Nereikė́jo!",
+              "note": "Literally 'it wasn't needed!' – a polite thing to say when getting a gift."
+            }
+          ]
+        },
+        {
+          "id": "L10-5",
+          "title": "Toasts & traditions",
+          "items": [
+            {
+              "id": "l10-uz-seima",
+              "lithuanian": "Už šeimą!",
+              "english": "To the family!",
+              "stressed": "Ùž šeĩmą!"
+            },
+            {
+              "id": "l10-uz-meile",
+              "lithuanian": "Už meilę!",
+              "english": "To love!",
+              "stressed": "Ùž méilę!"
+            },
+            {
+              "id": "l10-uz-mus",
+              "lithuanian": "Už mus!",
+              "english": "To us!",
+              "stressed": "Ùž mùs!"
+            },
+            {
+              "id": "l10-pakelkime-taures",
+              "lithuanian": "Pakelkime taures!",
+              "english": "Let's raise our glasses!",
+              "stressed": "Pakélkime taurès!"
+            },
+            {
+              "id": "l10-traukiame-siaudelius",
+              "lithuanian": "Traukiame šiaudelius!",
+              "english": "Let's pull the straws!",
+              "stressed": "Tráukiame šiaudeliùs!",
+              "note": "A Kūčios fortune-telling game: a long straw means a long life.",
+              "alt": [
+                "We're pulling straws!"
+              ]
+            }
+          ]
+        }
+      ],
+      "mission": {
+        "id": "M10",
+        "title": "Kūčios with the family",
+        "intro": "It's 24 December. The candles are lit and twelve dishes are on the table. His grandma welcomes you…",
+        "partner": {
+          "name": "Grandma",
+          "avatar": "👵"
+        },
+        "turns": [
+          {
+            "them": {
+              "id": "m10-1a-labas-vakaras-vaikeli-ramiu-kuciu",
+              "lithuanian": "Labas vakaras, vaikeli! Ramių Kūčių!",
+              "english": "Good evening, dear! A peaceful Christmas Eve!",
+              "stressed": "Lãbas vãkaras, vaikẽli! Ramių̃ Kū́čių!"
+            },
+            "reply": {
+              "id": "m10-1b-ramiu-kuciu",
+              "lithuanian": "Ramių Kūčių!",
+              "english": "A peaceful Christmas Eve!",
+              "stressed": "Ramių̃ Kū́čių!"
+            },
+            "type": "choose",
+            "options": [
+              "Laimingų Naujųjų metų, vakar!",
+              "Kur yra stotis?"
+            ]
+          },
+          {
+            "them": {
+              "id": "m10-2a-prasom-prie-stalo-cia-dvylika-patieka",
+              "lithuanian": "Prašom prie stalo. Čia dvylika patiekalų.",
+              "english": "Please come to the table. Here are twelve dishes.",
+              "stressed": "Prãšom priẽ stãlo. Čià dvýlika pãtiekalų."
+            },
+            "reply": {
+              "id": "m10-2b-labai-grazu",
+              "lithuanian": "Labai gražu!",
+              "english": "Very beautiful!",
+              "stressed": "Labaĩ gražù!"
+            },
+            "type": "choose",
+            "options": [
+              "Sąskaitą, prašau.",
+              "Aš vėluoju!"
+            ]
+          },
+          {
+            "them": {
+              "id": "m10-3a-paragauk-kuciuku-su-aguonu-pienu",
+              "lithuanian": "Paragauk kūčiukų su aguonų pienu.",
+              "english": "Try the kūčiukai with poppy-seed milk.",
+              "stressed": "Parãgauk kūčiùkų sù aguonų̃ píenu."
+            },
+            "reply": {
+              "id": "m10-3b-mmm-labai-skanu",
+              "lithuanian": "Mmm, labai skanu!",
+              "english": "Mmm, delicious!",
+              "stressed": "Mmm, labaĩ skanù!"
+            },
+            "type": "choose",
+            "options": [
+              "Per didelis.",
+              "Ne, aš alkana."
+            ]
+          },
+          {
+            "them": {
+              "id": "m10-4a-traukiame-siaudelius-ilgas-siaudelis",
+              "lithuanian": "Traukiame šiaudelius! Ilgas šiaudelis – ilgas gyvenimas.",
+              "english": "Let's pull straws! A long straw – a long life.",
+              "stressed": "Tráukiame šiaudeliùs! Ìlgas šiaudẽlis – ìlgas gyvẽnimas."
+            },
+            "reply": {
+              "id": "m10-4b-oi-koks-ilgas",
+              "lithuanian": "Oi, koks ilgas!",
+              "english": "Oh, how long it is!",
+              "stressed": "Õi, kóks ìlgas!"
+            },
+            "type": "choose",
+            "options": [
+              "Pigu!",
+              "Su grietine."
+            ]
+          },
+          {
+            "them": {
+              "id": "m10-5a-cia-tau-dovana",
+              "lithuanian": "Čia tau dovana.",
+              "english": "Here's a present for you.",
+              "stressed": "Čià táu dovanà."
+            },
+            "reply": {
+              "id": "m10-5b-kokia-grazi-dovana-aciu",
+              "lithuanian": "Kokia graži dovana! Ačiū!",
+              "english": "What a lovely present! Thanks!",
+              "stressed": "Kokià gražì dovanà! Ãčiū!"
+            },
+            "type": "choose",
+            "options": [
+              "Tai per brangu.",
+              "Atidaryk!"
+            ],
+            "speaker": {
+              "name": "His dad",
+              "avatar": "👨‍🦳"
+            }
+          },
+          {
+            "them": {
+              "id": "m10-6a-pakelkime-taures-uz-seima",
+              "lithuanian": "Pakelkime taures! Už šeimą!",
+              "english": "Let's raise our glasses! To the family!",
+              "stressed": "Pakélkime taurès! Ùž šeĩmą!"
+            },
+            "reply": {
+              "id": "m10-6b-uz-seima-i-sveikata",
+              "lithuanian": "Už šeimą! Į sveikatą!",
+              "english": "To the family! Cheers!",
+              "stressed": "Ùž šeĩmą! Į̃ sveĩkatą!"
+            },
+            "type": "build",
+            "options": [
+              "meilę",
+              "mus"
+            ],
+            "speaker": {
+              "name": "His dad",
+              "avatar": "👨‍🦳"
+            },
+            "hint": "To the family! Cheers!"
+          },
+          {
+            "them": {
+              "id": "m10-7a-linksmu-kaledu",
+              "lithuanian": "Linksmų Kalėdų!",
+              "english": "Merry Christmas!",
+              "stressed": "Linksmų̃ Kalė́dų!"
+            },
+            "reply": {
+              "id": "m10-7b-linksmu-kaledu-sveikatos-ir-laimes",
+              "lithuanian": "Linksmų Kalėdų! Sveikatos ir laimės!",
+              "english": "Merry Christmas! Health and happiness!",
+              "stressed": "Linksmų̃ Kalė́dų! Sveĩkatos ir̃ láimės!"
+            },
+            "type": "choose",
+            "options": [
+              "Viso gero, Kūčios!",
+              "Bokalą alaus."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
