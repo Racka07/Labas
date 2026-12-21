@@ -1,7 +1,7 @@
 // The lesson / practice / review runner: renders every question type and the feedback sheet.
 import { play, stop, sfx } from './audio.js';
 import { checkTyped, clean, fold, esc, shuffle, pick, hasLtLetters } from './text.js';
-import { listen, speechAvailable, speechUnavailableReason } from './speech.js';
+import { listen, speechAvailable } from './speech.js';
 import * as store from './store.js';
 import { storkSVG, setMood } from './mascot.js';
 import { shake, vibrate, toast } from './fx.js';
@@ -141,6 +141,12 @@ export function runSession(opts) {
 
     if (r.skipped) {
       showSheet(q, r, 'skip');
+      return;
+    }
+    if (r.selfCheck) {
+      if (!isRetry) firstTry++;
+      sfx('correct');
+      showSheet(q, r, 'ok');
       return;
     }
 
@@ -358,30 +364,70 @@ const RENDER = {
     const it = q.item;
     const v = el(`<div class="speak">
       ${promptBubble(it)}
-      <button class="mic-btn" aria-label="Tap and speak">${ICON.mic}</button>
-      <p class="mic-status">Tap the microphone and say it in Lithuanian</p>
-      <button class="link-btn skip-speak">Can't speak now</button>
+      <div class="speak-mic">
+        <button class="mic-btn" aria-label="Tap and speak">${ICON.mic}</button>
+        <p class="mic-status">Tap the microphone, then say it in Lithuanian</p>
+      </div>
+      <div class="speak-self" hidden>
+        <p class="self-howto">🗣️ Listen, then say it out loud – twice is even better!</p>
+        <button class="btn primary big said-it">I said it! ✓</button>
+      </div>
+      <div class="speak-links">
+        <button class="link-btn said-it-link" hidden>I said it right ✓</button>
+        <button class="link-btn mode-switch"></button>
+        <button class="link-btn skip-speak">Can't speak now</button>
+      </div>
     </div>`);
     const mic = v.querySelector('.mic-btn'), status = v.querySelector('.mic-status');
-    let tries = 0;
+    const micBox = v.querySelector('.speak-mic'), selfBox = v.querySelector('.speak-self');
+    const switchBtn = v.querySelector('.mode-switch'), saidLink = v.querySelector('.said-it-link');
+    let tries = 0, quickSilences = 0;
     const skip = (message) => api.done({ skipped: true, correct: false, message });
+    const selfDone = () => api.done({ selfCheck: true, correct: true, message: 'Great – saying it out loud is the best practice!' });
+
+    const setMode = (mode, remember) => {
+      const self = mode === 'self' || !speechAvailable();
+      if (remember) store.setSetting('speakMode', self ? 'self' : 'mic');
+      micBox.hidden = self; selfBox.hidden = !self;
+      saidLink.hidden = true;
+      switchBtn.hidden = !speechAvailable();
+      switchBtn.textContent = self ? '🎙️ Try the microphone' : 'Use self-check instead';
+    };
+    switchBtn.onclick = () => setMode(selfBox.hidden ? 'self' : 'mic', true);
+    v.querySelector('.said-it').onclick = selfDone;
+    saidLink.onclick = selfDone;
     v.querySelector('.skip-speak').onclick = () => skip('Skipped – no heart lost.');
+
     mic.onclick = async () => {
       if (mic.classList.contains('listening')) return;
       stop();
-      mic.classList.add('listening'); status.textContent = 'Listening… 🎙️';
+      await new Promise((r) => setTimeout(r, 200));   // let iOS release the audio session first
+      mic.classList.add('listening'); status.textContent = 'Listening… speak now 🎙️';
       const r = await listen(it.lithuanian);
       mic.classList.remove('listening');
-      if (r.fatal) { toast(r.error + ' Skipping speaking (no heart lost).'); return skip(r.error); }
-      if (r.ok) return api.done({ correct: true, heard: r.heard });
+      if (r.status === 'ok') return api.done({ correct: true, heard: r.heard });
+      if (r.status === 'fatal') {
+        toast(r.message + ' Switched to self-check.', 3200);
+        return setMode('self', false);
+      }
+      if (r.status === 'silence') {
+        if (r.quick && ++quickSilences >= 2) {
+          toast('The microphone doesn\'t seem to work here – switched to self-check 🗣️', 3600);
+          return setMode('self', true);
+        }
+        status.textContent = 'I didn\'t hear anything – tap the mic and speak straight away.';
+        return;
+      }
+      // heard something else
       tries++;
       shake(mic);
+      saidLink.hidden = false;
       if (tries >= 3) return api.done({ skipped: true, correct: false, heard: r.heard, message: 'Speech recognition can be fussy – keep practising out loud!' });
-      status.innerHTML = r.heard ? `I heard “${esc(r.heard)}” – try again (${3 - tries} left)` : `${esc(r.error || 'Try again')} (${3 - tries} left)`;
+      status.innerHTML = `I heard “${esc(r.heard)}” – try again (${3 - tries} left)`;
     };
     return { el: v, onShow: () => {
-      if (!speechAvailable()) { status.textContent = speechUnavailableReason() + ' Skipping…'; setTimeout(() => skip(speechUnavailableReason()), 900); }
-      else autoPlay(it.id);
+      setMode(store.state().settings.speakMode === 'self' ? 'self' : 'mic', false);
+      autoPlay(it.id);
     }, evaluate: () => ({ correct: false }) };
   },
 };

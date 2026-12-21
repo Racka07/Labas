@@ -16,7 +16,7 @@ const DEFAULT = () => ({
   levels: [],                   // passed level ids (mission passed)
   items: {},                    // itemId -> { c: correct, w: wrong, learned: bool }
   review: {},                   // itemId -> { box: 0..3, due: timestamp }
-  settings: { sound: true, speak: true, stress: true, autoplay: true },
+  settings: { sound: true, speak: true, stress: true, autoplay: true, speakMode: 'mic' },
 });
 
 let S = load();

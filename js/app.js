@@ -7,7 +7,6 @@ import { runSession, audioButtons, ICON } from './lesson.js';
 import { runMission, MAX_MISSION_MISTAKES } from './mission.js';
 import { storkSVG, setMood } from './mascot.js';
 import { confetti, toast } from './fx.js';
-import { speechAvailable } from './speech.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 let C;                       // content.json
@@ -70,7 +69,7 @@ function poolFor(lv) {
   return C.levels.filter((l) => l.id <= lv.id).flatMap((l) => l.lessons.flatMap((x) => x.items));
 }
 const levelItems = (lv) => lv.lessons.flatMap((l) => l.items);
-const speakOn = () => store.state().settings.speak && speechAvailable();
+const speakOn = () => store.state().settings.speak;
 
 function topbar() {
   const s = store.currentStreak(), h = store.hearts();
@@ -467,7 +466,9 @@ function renderSettings(root) {
       ${toggle('sound', 'Sound effects')}
       ${toggle('autoplay', 'Play audio automatically', 'Lithuanian audio plays when a question or answer appears')}
       ${toggle('stress', 'Show stress hints', 'e.g. lãbas – marks show which syllable to stress')}
-      ${toggle('speak', 'Speaking exercises', srOK ? 'Uses your microphone (lt-LT speech recognition)' : 'Not supported in this browser – they will be skipped')}
+      ${toggle('speak', 'Speaking exercises', 'Say phrases out loud')}
+      ${srOK ? `<label class="row toggle"><div><b>Check speaking with the microphone</b><small>Off = self-check: listen, say it, tap “I said it”. Turn off if the mic keeps failing (common on iPhone).</small></div>
+        <input type="checkbox" data-mic ${S.settings.speakMode !== 'self' ? 'checked' : ''}><span class="sw" aria-hidden="true"></span></label>` : ''}
     </div>
     <h3 class="sec-title">Backup</h3>
     <div class="card">
@@ -484,6 +485,7 @@ function renderSettings(root) {
     </div>
   </section>`;
   wireTopbar(root);
+  root.querySelector('[data-mic]')?.addEventListener('change', (e) => { store.setSetting('speakMode', e.target.checked ? 'mic' : 'self'); sfx('tap'); });
   root.querySelectorAll('[data-set]').forEach((c) => (c.onchange = () => { store.setSetting(c.dataset.set, c.checked); sfx('tap'); }));
   root.querySelectorAll('[data-goal]').forEach((b) => (b.onclick = () => { store.setGoal(+b.dataset.goal); sfx('tap'); render(); }));
   root.querySelector('[data-copy]').onclick = async () => {

@@ -1,6 +1,6 @@
 // Labas! service worker – offline app shell + every audio file.
 // Bump VERSION whenever you change app files so phones pick up the update.
-const VERSION = 'labas-v1';
+const VERSION = 'labas-v2';
 const SHELL_CACHE = `${VERSION}-shell`;
 const AUDIO_CACHE = 'labas-audio';          // kept across versions; new files are added, stale ones pruned
 
