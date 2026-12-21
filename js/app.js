@@ -51,6 +51,7 @@ function go(t, fromHash) {
   window.scrollTo(0, 0);
 }
 function render() {
+  if (reloadPending && !busy()) return reloadIfPending();
   const main = $('#app');
   ({ learn: renderLearn, review: renderReview, stats: renderStats, settings: renderSettings })[tab](main);
   const due = store.dueReviewIds().filter((id) => itemById[id]).length;
@@ -505,15 +506,25 @@ function renderSettings(root) {
 }
 
 // ------------------------------------------------------------------ PWA
+// Updates install by themselves: when a new version takes over, the app reloads
+// right away – or, if she's in the middle of a lesson/result screen, as soon as she's back on the map.
+let reloadPending = false;
+function busy() { return document.body.classList.contains('in-session') || document.body.classList.contains('in-overlay'); }
+function reloadIfPending() {
+  if (reloadPending && !busy()) { reloadPending = false; location.reload(); }
+}
 function registerSW() {
   if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
+  const hadController = !!navigator.serviceWorker.controller;   // false on the very first install: no reload then
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController) return;
+    reloadPending = true;
+    reloadIfPending();
+  });
   navigator.serviceWorker.register('sw.js').then((reg) => {
-    reg.addEventListener('updatefound', () => {
-      const nw = reg.installing;
-      nw && nw.addEventListener('statechange', () => {
-        if (nw.state === 'installed' && navigator.serviceWorker.controller) toast('Update ready – reopen the app to get it ✨', 4000);
-      });
-    });
+    // iPhone keeps Home Screen apps suspended, so also look for updates whenever the app comes back.
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
+    setInterval(() => reg.update().catch(() => {}), 30 * 60 * 1000);
   }).catch((e) => console.warn('SW registration failed', e));
 }
 

@@ -1,13 +1,13 @@
 // Labas! service worker – offline app shell + every audio file.
 // Bump VERSION whenever you change app files so phones pick up the update.
-const VERSION = 'labas-v2';
+const VERSION = 'labas-v3';
 const SHELL_CACHE = `${VERSION}-shell`;
 const AUDIO_CACHE = 'labas-audio';          // kept across versions; new files are added, stale ones pruned
 
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'js/app.js', 'js/store.js', 'js/text.js', 'js/audio.js', 'js/questions.js', 'js/lesson.js',
-  'js/mission.js', 'js/mascot.js', 'js/fx.js', 'js/speech.js',
+  'js/mission.js', 'js/mascot.js', 'js/fx.js', 'js/speech.js', 'js/recorder.js',
   'data/content.json',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];

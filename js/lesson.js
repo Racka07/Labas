@@ -2,6 +2,7 @@
 import { play, stop, sfx } from './audio.js';
 import { checkTyped, clean, fold, esc, shuffle, pick, hasLtLetters } from './text.js';
 import { listen, speechAvailable } from './speech.js';
+import { recordingSupported, startRecording, playRecording, discardRecording } from './recorder.js';
 import * as store from './store.js';
 import { storkSVG, setMood } from './mascot.js';
 import { shake, vibrate, toast } from './fx.js';
@@ -86,7 +87,7 @@ export function runSession(opts) {
   };
   checkBtn.onclick = () => { if (view && !busy) submit(view.evaluate()); };
 
-  function cleanup() { stop(); root.hidden = true; root.innerHTML = ''; document.body.classList.remove('in-session'); document.onkeydown = null; }
+  function cleanup() { stop(); discardRecording(); root.hidden = true; root.innerHTML = ''; document.body.classList.remove('in-session'); document.onkeydown = null; }
 
   function progress() {
     const p = Math.round((i / queue.length) * 100);
@@ -207,7 +208,7 @@ export function runSession(opts) {
     const cont = fb.querySelector('.continue');
     cont.focus({ preventScroll: true });
     cont.onclick = () => {
-      stop();
+      stop(); discardRecording();
       if (useHearts && store.hearts() <= 0) { cleanup(); opts.onOutOfHearts && opts.onOutOfHearts(); return; }
       i++; next();
     };
@@ -369,7 +370,16 @@ const RENDER = {
         <p class="mic-status">Tap the microphone, then say it in Lithuanian</p>
       </div>
       <div class="speak-self" hidden>
-        <p class="self-howto">🗣️ Listen, then say it out loud – twice is even better!</p>
+        <p class="self-howto">🗣️ Listen, then say it out loud</p>
+        <div class="rec-box" hidden>
+          <button class="rec-btn" aria-label="Record yourself"><span class="rec-dot"></span><span class="rec-label">Record me</span></button>
+          <div class="compare" hidden>
+            <button class="cmp-btn mine">▶ My voice</button>
+            <button class="cmp-btn native" data-play="${esc(it.id)}">🔊 Native</button>
+            <button class="cmp-btn native" data-play="${esc(it.id)}" data-slow="1">🐢 Slow</button>
+          </div>
+          <p class="rec-hint">Record yourself, then play both and compare.</p>
+        </div>
         <button class="btn primary big said-it">I said it! ✓</button>
       </div>
       <div class="speak-links">
@@ -382,8 +392,8 @@ const RENDER = {
     const micBox = v.querySelector('.speak-mic'), selfBox = v.querySelector('.speak-self');
     const switchBtn = v.querySelector('.mode-switch'), saidLink = v.querySelector('.said-it-link');
     let tries = 0, quickSilences = 0;
-    const skip = (message) => api.done({ skipped: true, correct: false, message });
-    const selfDone = () => api.done({ selfCheck: true, correct: true, message: 'Great – saying it out loud is the best practice!' });
+    const skip = (message) => { session && session.stop(); discardRecording(); api.done({ skipped: true, correct: false, message }); };
+    const selfDone = () => { session && session.stop(); discardRecording(); api.done({ selfCheck: true, correct: true, message: 'Great – saying it out loud is the best practice!' }); };
 
     const setMode = (mode, remember) => {
       const self = mode === 'self' || !speechAvailable();
@@ -395,6 +405,33 @@ const RENDER = {
     };
     switchBtn.onclick = () => setMode(selfBox.hidden ? 'self' : 'mic', true);
     v.querySelector('.said-it').onclick = selfDone;
+
+    // record & compare (self-check mode)
+    const recBox = v.querySelector('.rec-box'), recBtn = v.querySelector('.rec-btn'), recLabel = v.querySelector('.rec-label');
+    const compare = v.querySelector('.compare'), recHint = v.querySelector('.rec-hint');
+    recBox.hidden = !recordingSupported();
+    let session = null;
+    recBtn.onclick = async () => {
+      if (session) { session.stop(); return; }
+      stop();
+      try {
+        session = await startRecording();
+      } catch (e) {
+        recBox.hidden = true;
+        toast('Microphone access is off – you can still practise out loud 🗣️', 3200);
+        return;
+      }
+      recBtn.classList.add('recording'); recLabel.textContent = 'Stop'; recHint.textContent = 'Recording… say it now (stops after 6 s)';
+      const { size } = await session.stopped;
+      session = null;
+      recBtn.classList.remove('recording'); recLabel.textContent = 'Record again';
+      if (!size) { recHint.textContent = 'Nothing was recorded – try again.'; return; }
+      compare.hidden = false;
+      recHint.textContent = 'Play both – do they sound alike? 🎧';
+      await playRecording();
+      setTimeout(() => play(it.id), 250);
+    };
+    v.querySelector('.cmp-btn.mine').onclick = () => { stop(); playRecording(); };
     saidLink.onclick = selfDone;
     v.querySelector('.skip-speak').onclick = () => skip('Skipped – no heart lost.');
 

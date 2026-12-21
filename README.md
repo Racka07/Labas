@@ -122,11 +122,11 @@ Then open http://localhost:8000. It must be served over http(s), not opened as a
 3. After a minute the app is live at **https://racka07.github.io/Labas/**.
 4. On her iPhone: open that link in **Safari → Share → Add to Home Screen**. It opens full-screen like an app. The first launch downloads all lessons and audio (~8 MB), and after that it works offline.
 
-After an update: bump `VERSION` in `sw.js`, push, then close and reopen the app (sometimes twice) to get the new version.
+After an update: bump `VERSION` in `sw.js` and push. Installed apps check for updates whenever they're opened or brought back to the front, download the new version in the background and reload themselves (never in the middle of a lesson). GitHub Pages can take up to ~10 minutes to serve new files.
 
 ## Speaking practice
 
-"Say it out loud" questions use the browser's speech recognition with `lang = "lt-LT"`. The answer is compared ignoring case, punctuation and accents, and close matches are accepted. If speech recognition isn't supported, the mic permission is denied, or Lithuanian isn't available, the question is skipped and **no heart is lost**. Speaking questions can also be turned off in Settings. On iPhone this works best in Safari itself, because some iOS versions block the microphone for Home Screen apps.
+"Say it out loud" questions use the browser's speech recognition with `lang = "lt-LT"`. The answer is compared ignoring case, punctuation and accents, and close matches are accepted. Silence never counts as wrong. If speech recognition isn't supported, the mic is denied, or it keeps giving up instantly (common on iPhone, which may not recognise Lithuanian), the app switches to **self-check**: listen, **record yourself and play it back next to the native audio**, then tap "I said it!". No heart is ever lost on speaking. Speaking questions can also be turned off in Settings. On iPhone this works best in Safari itself, because some iOS versions block the microphone for Home Screen apps.
 
 ## Progress & backup
 
