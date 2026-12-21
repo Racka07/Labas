@@ -1,5 +1,5 @@
 // The lesson / practice / review runner: renders every question type and the feedback sheet.
-import { play, stop, sfx } from './audio.js';
+import { play, playWord, stop, sfx } from './audio.js';
 import { checkTyped, clean, fold, esc, shuffle, pick, hasLtLetters } from './text.js';
 import { listen, speechAvailable } from './speech.js';
 import { recordingSupported, startRecording, playRecording, discardRecording } from './recorder.js';
@@ -35,6 +35,7 @@ const LABEL = {
   mc_en_lt: 'How do you say this?',
   listen_pick: 'Tap what you hear',
   listen_type: 'Type what you hear',
+  listen_build: 'Build what you hear',
   build_en_lt: 'Translate into Lithuanian',
   build_lt_en: 'Translate into English',
   fill: 'Fill in the blank',
@@ -309,6 +310,7 @@ const RENDER = {
       markCorrect: () => input.classList.add('right'), markWrong: () => input.classList.add('wrong') };
   },
   build_en_lt(q, api) { return buildView(q, api, false); },
+  listen_build(q, api) { return buildView(q, api, false, true); },
   build_lt_en(q, api) { return buildView(q, api, true); },
   fill(q, api) {
     const sentence = q.parts.map((w, n) => (n === q.blank ? '<span class="blank">&nbsp;</span>' : esc(w))).join(' ');
@@ -469,10 +471,13 @@ const RENDER = {
   },
 };
 
-function buildView(q, api, toEnglish) {
+function buildView(q, api, toEnglish, listening = false) {
   const it = q.item;
+  const prompt = listening
+    ? `<div class="listen-box">${audioButtons(it.id, { big: true })}</div><div class="listen-meaning">“${esc(it.english)}”</div>`
+    : toEnglish ? promptBubble(it) : promptBubble(it, { lt: false });
   const v = el(`<div class="build">
-    ${toEnglish ? promptBubble(it) : promptBubble(it, { lt: false })}
+    ${prompt}
     <div class="answer-line" aria-label="Your answer"></div>
     <div class="bank ${toEnglish ? '' : 'lt'}">${q.tiles.map((t, n) => `<button class="tile" data-n="${n}">${esc(t)}</button>`).join('')}</div>
   </div>`);
@@ -487,10 +492,12 @@ function buildView(q, api, toEnglish) {
   bank.querySelectorAll('.tile').forEach((b) => (b.onclick = () => {
     const n = +b.dataset.n;
     if (chosen.includes(n)) return;
-    chosen.push(n); sfx('tap'); refresh();
+    chosen.push(n);
+    if (toEnglish) sfx('tap'); else playWord(q.tiles[n]);   // Lithuanian tiles say their word
+    refresh();
   }));
   const text = () => chosen.map((n) => q.tiles[n]).join(' ');
-  return { el: v, onShow: () => toEnglish && autoPlay(it.id),
+  return { el: v, onShow: () => (toEnglish || listening) && autoPlay(it.id),
     evaluate: () => {
       v.querySelectorAll('.tile').forEach((b) => (b.disabled = true));
       const t = clean(text());

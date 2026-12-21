@@ -10,7 +10,8 @@ A friendly, Duolingo-style web app for learning Lithuanian from zero. Made for a
 - Gandras the stork 🐦 (Lithuania's national bird) reacts to right and wrong answers.
 - Streak, XP, adjustable daily goal, 5 hearts (one comes back every 30 minutes), confetti and sounds, and a shake on wrong answers. Respects `prefers-reduced-motion`.
 - Mistakes review with spaced repetition (1 → 3 → 7 days), plus a stats page (streak, XP, words learned, weakest words, badges).
-- 7 question types: multiple choice, build the sentence (EN→LT and LT→EN), listen & pick, listen & type, match pairs, fill the blank, and speak it (microphone).
+- 7 question types: multiple choice, build the sentence (EN→LT and LT→EN), listen & pick, listen & build (sentences: hear it, see the English meaning, rebuild it from Lithuanian tiles) or listen & type (single words), match pairs, fill the blank, and speak it (microphone or record-and-compare).
+- Lithuanian word tiles say their word when tapped (one MP3 per word in `audio/w/`).
 - Real Lithuanian neural-voice audio for every phrase, with a 🐢 0.75× slow button.
 
 | Level | Situation |
@@ -42,6 +43,8 @@ js/mascot.js             the stork SVG
 js/fx.js                 confetti, shake, toast
 data/content.json        ALL lessons, missions and grammar tips. Edit this file.
 audio/<id>.mp3           one MP3 per phrase (generated)
+audio/w/<word>.mp3       one MP3 per single word, for word tiles (generated)
+audio/words.json         list of word files (generated, used by the offline cache)
 scripts/make_audio.py    generates the MP3s
 sw.js                    service worker (offline + audio cache)
 manifest.webmanifest     PWA manifest
@@ -92,7 +95,7 @@ Tips:
 
 ## Audio: `scripts/make_audio.py`
 
-The script uses [edge-tts](https://github.com/rany2/edge-tts) with the Lithuanian neural voice `lt-LT-OnaNeural`, falling back to `lt-LT-LeonasNeural`. It finds **every** object in `content.json` that has an `id` and a `lithuanian` field (lesson items and mission lines) and writes `audio/<id>.mp3`. Files that already exist are skipped.
+The script uses [edge-tts](https://github.com/rany2/edge-tts) with the Lithuanian neural voice `lt-LT-OnaNeural`, falling back to `lt-LT-LeonasNeural`. It finds **every** object in `content.json` that has an `id` and a `lithuanian` field (lesson items and mission lines) and writes `audio/<id>.mp3`. It also makes one MP3 per individual word in `audio/w/` (for the tappable word tiles) and lists them in `audio/words.json`. Files that already exist are skipped.
 
 ```bash
 pip install edge-tts

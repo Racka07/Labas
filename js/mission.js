@@ -1,5 +1,5 @@
 // MISSION: a short role-play. The other person speaks (with audio), she picks or builds the reply.
-import { play, stop, sfx } from './audio.js';
+import { play, playWord, stop, sfx } from './audio.js';
 import { clean, esc, shuffle, words } from './text.js';
 import * as store from './store.js';
 import { storkSVG, setMood } from './mascot.js';
@@ -111,7 +111,7 @@ export function runMission(opts) {
         line.querySelectorAll('.tile').forEach((b) => (b.onclick = () => { chosen.splice(chosen.indexOf(+b.dataset.n), 1); refresh(); }));
         check.disabled = !chosen.length;
       };
-      bank.querySelectorAll('.tile').forEach((b) => (b.onclick = () => { const n = +b.dataset.n; if (!chosen.includes(n)) { chosen.push(n); sfx('tap'); refresh(); } }));
+      bank.querySelectorAll('.tile').forEach((b) => (b.onclick = () => { const n = +b.dataset.n; if (!chosen.includes(n)) { chosen.push(n); playWord(tiles[n]); refresh(); } }));
       check.onclick = () => {
         const said = chosen.map((n) => tiles[n]).join(' ');
         answer(turn, clean(said) === clean(turn.reply.lithuanian), said);

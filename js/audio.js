@@ -1,5 +1,6 @@
 // Phrase audio (pre-generated MP3s) + synthesized sound effects.
 import { state } from './store.js';
+import { wordSlug } from './text.js';
 
 const player = new Audio();
 player.preload = 'auto';
@@ -8,8 +9,17 @@ let textById = {};
 export function registerTexts(map) { textById = map; }
 
 let playToken = 0;
-export function play(id, { slow = false } = {}) {
+export function play(id, opts = {}) {
   if (!id) return Promise.resolve();
+  return playSrc(`audio/${encodeURIComponent(id)}.mp3`, textById[id], opts);
+}
+// a single Lithuanian word (word tiles)
+export function playWord(word, opts = {}) {
+  const slug = wordSlug(word);
+  if (!slug) return Promise.resolve();
+  return playSrc(`audio/w/${encodeURIComponent(slug)}.mp3`, word, opts);
+}
+function playSrc(src, text, { slow = false } = {}) {
   const token = ++playToken;
   const rate = slow ? 0.75 : 1;
   return new Promise((resolve) => {
@@ -17,11 +27,11 @@ export function play(id, { slow = false } = {}) {
     const fallback = () => {
       if (fellBack || token !== playToken) return;
       fellBack = true;
-      speakFallback(textById[id], rate).then(resolve);
+      speakFallback(text, rate).then(resolve);
     };
     player.onended = () => resolve();
     player.onerror = fallback;
-    player.src = `audio/${encodeURIComponent(id)}.mp3`;
+    player.src = src;
     player.defaultPlaybackRate = rate;
     player.playbackRate = rate;
     player.onplaying = () => { player.playbackRate = rate; };

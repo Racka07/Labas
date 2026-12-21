@@ -1,7 +1,7 @@
 // Builds the question queue for lessons, practice and mistakes review.
 import { words, shuffle, pick, clean, fold } from './text.js';
 
-export const TYPES = ['mc_lt_en', 'mc_en_lt', 'listen_pick', 'listen_type', 'build_en_lt', 'build_lt_en', 'fill', 'match', 'speak'];
+export const TYPES = ['mc_lt_en', 'mc_en_lt', 'listen_pick', 'listen_type', 'listen_build', 'build_en_lt', 'build_lt_en', 'fill', 'match', 'speak'];
 
 // ----- proper nouns (keep their capital letter on word tiles)
 const proper = new Set();
@@ -29,7 +29,8 @@ export function eligible(type, it) {
     case 'build_en_lt': return n >= 2 && n <= 7;
     case 'build_lt_en': return ne >= 2 && ne <= 8;
     case 'fill': return n >= 2 && words(lt).some((w) => clean(w).length >= 2);
-    case 'listen_type': return !ell && n <= 4 && lt.length <= 34;
+    case 'listen_type': return !ell && n === 1 && lt.length <= 20;     // single words: type them
+    case 'listen_build': return !ell && n >= 2 && n <= 7;             // sentences: rebuild from tiles
     case 'speak': return !ell && n <= 5;
     default: return true;
   }
@@ -88,6 +89,7 @@ export function makeQuestion(type, it, ctx, extra = {}) {
     case 'listen_type':
       q.answers = [it.lithuanian];
       break;
+    case 'listen_build':
     case 'build_en_lt': {
       const ws = tileWords(it.lithuanian);
       q.answers = [it.lithuanian];
@@ -145,11 +147,12 @@ export function lessonQuestions(items, ctx, { intro = 3, total = 10, speakOn = t
   const m = makeMatch(matchPool.slice(0, 12));
   if (m) rest.push(m);
 
-  const plan = ['listen_pick', 'build_en_lt', 'listen_type', 'fill', 'build_lt_en', speakOn ? 'speak' : 'mc_en_lt', 'mc_en_lt', 'listen_pick', 'mc_lt_en', 'build_en_lt'];
-  for (const t of plan) {
+  const plan = ['listen_pick', 'build_en_lt', 'listen_build|listen_type', 'fill', 'build_lt_en', speakOn ? 'speak' : 'mc_en_lt', 'mc_en_lt', 'listen_pick', 'mc_lt_en', 'build_en_lt'];
+  for (const choice of plan) {
     if (first.length + rest.length >= total) break;
-    const cands = items.filter((i) => eligible(t, i));
-    if (!cands.length) continue;
+    let t = null, cands = [];
+    for (const opt of choice.split('|')) { cands = items.filter((i) => eligible(opt, i)); if (cands.length) { t = opt; break; } }
+    if (!t) continue;
     const min = Math.min(...cands.map((c) => used.get(c.id) || 0));
     const it = pick(cands.filter((c) => (used.get(c.id) || 0) === min));
     rest.push(makeQuestion(t, it, ctx)); use(it);
@@ -159,7 +162,7 @@ export function lessonQuestions(items, ctx, { intro = 3, total = 10, speakOn = t
 
 export function reviewQuestions(items, ctx, { speakOn = true, max = 12 } = {}) {
   const chosen = shuffle(items).slice(0, max);
-  const types = ['mc_lt_en', 'mc_en_lt', 'listen_pick', 'listen_type', 'build_en_lt', 'build_lt_en', 'fill'];
+  const types = ['mc_lt_en', 'mc_en_lt', 'listen_pick', 'listen_type', 'listen_build', 'build_en_lt', 'build_lt_en', 'fill'];
   if (speakOn) types.push('speak');
   const qs = chosen.map((it) => makeQuestion(pick(types.filter((t) => eligible(t, it))), it, ctx));
   if (chosen.length >= 5) { const m = makeMatch(chosen); if (m) qs.splice(Math.floor(qs.length / 2), 0, m); }

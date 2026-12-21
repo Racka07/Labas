@@ -1,6 +1,6 @@
 // Labas! service worker – offline app shell + every audio file.
 // Bump VERSION whenever you change app files so phones pick up the update.
-const VERSION = 'labas-v3';
+const VERSION = 'labas-v4';
 const SHELL_CACHE = `${VERSION}-shell`;
 const AUDIO_CACHE = 'labas-audio';          // kept across versions; new files are added, stale ones pruned
 
@@ -24,8 +24,13 @@ function audioIds(node, out = new Set()) {
 async function cacheAudio() {
   const res = await fetch('data/content.json', { cache: 'no-cache' });
   const ids = [...audioIds(await res.json())];
+  let words = [];
+  try { words = await (await fetch('audio/words.json', { cache: 'no-cache' })).json(); } catch {}
   const cache = await caches.open(AUDIO_CACHE);
-  const want = new Set(ids.map((id) => new URL(`audio/${encodeURIComponent(id)}.mp3`, self.registration.scope).href));
+  const want = new Set([
+    ...ids.map((id) => new URL(`audio/${encodeURIComponent(id)}.mp3`, self.registration.scope).href),
+    ...words.map((w) => new URL(`audio/w/${encodeURIComponent(w)}.mp3`, self.registration.scope).href),
+  ]);
   // prune audio for phrases that were removed
   for (const req of await cache.keys()) if (!want.has(req.url)) await cache.delete(req);
   const missing = [];

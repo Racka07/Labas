@@ -73,3 +73,10 @@ export const pick = (a) => a[Math.floor(Math.random() * a.length)];
 export function esc(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
+
+// Lithuanian word -> file name of its audio (audio/w/<slug>.mp3). Must match word_slug() in scripts/make_audio.py
+const LT_MAP = { 'ą': 'a1', 'č': 'c1', 'ę': 'e1', 'ė': 'e2', 'į': 'i1', 'š': 's1', 'ų': 'u1', 'ū': 'u2', 'ž': 'z1' };
+export function wordSlug(word) {
+  const w = String(word).toLowerCase().replace(/^[.,!?;:…"“”„«»()–—]+|[.,!?;:…"“”„«»()–—]+$/g, '');
+  return [...w].map((c) => LT_MAP[c] || c).join('').replace(/[^\p{L}\p{N}-]/gu, '');
+}
